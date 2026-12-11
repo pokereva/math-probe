@@ -138,6 +138,8 @@ docker run --rm -p 8080:8080 math-probe
 - **数据持久化**：H2 文件库位于容器内 `/app/data`，免费实例的磁盘是临时的，重新部署/重启后历史会话会清空（题库每次启动自动重建，因此功能不受影响）。需要保留历史时，挂载 Render Disk 到 `/app/data`，或把 `spring.datasource` 换成 Postgres；
 - **AI 诊断**：在平台的 Environment 中设置 `DEEPSEEK_API_KEY`（`sync: false` 表示不在代码中留存），不设置则自动走规则化诊断。
 
+线上首页实拍（Render）：[docs/screens/08-online-home.png](docs/screens/08-online-home.png)
+
 ### 测试与验收
 
 ```bash
