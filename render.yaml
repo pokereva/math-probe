@@ -9,7 +9,6 @@ services:
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/catalog
-    autoDeployTrigger: commit
     envVars:
       - key: MATHPROBE_DB_PATH
         value: /app/data/mathprobe
