@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "grade": 2,
+  "items": [
+    {
+      "id": "g02-01",
+      "grade": 2,
+      "semester": 1,
+      "kp": "mul-div-basic",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：6 × 7 = ____",
+      "answer": "42",
+      "explain": "用乘法口诀“六七四十二”直接得 42；也可以把 6 × 7 看成 7 个 6 相加，6 + 6 + 6 + 6 + 6 + 6 + 6 = 42。"
+    },
+    {
+      "id": "g02-02",
+      "grade": 2,
+      "semester": 1,
+      "kp": "mul-div-basic",
+      "type": "single",
+      "level": "easy",
+      "stem": "每盒有 8 支彩笔，3 盒一共有多少支彩笔？",
+      "options": [
+        { "key": "A", "text": "11", "misconception": "OPERATION_CONFUSION" },
+        { "key": "B", "text": "24" },
+        { "key": "C", "text": "21", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "32", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "B",
+      "explain": "求 3 个 8 是多少，用乘法：8 × 3 = 24（支）。把 8 和 3 直接相加得 11 是错的，题目问的是 3 盒的总数。"
+    },
+    {
+      "id": "g02-03",
+      "grade": 2,
+      "semester": 2,
+      "kp": "mul-div-basic",
+      "type": "single",
+      "level": "medium",
+      "stem": "把 36 个苹果平均放进 4 个盘子，每个盘子放几个？",
+      "options": [
+        { "key": "A", "text": "6", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "B", "text": "32", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "9" },
+        { "key": "D", "text": "8", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "C",
+      "explain": "平均分用除法：36 ÷ 4 = 9（个），想口诀“四九三十六”。"
+    },
+    {
+      "id": "g02-04",
+      "grade": 2,
+      "semester": 2,
+      "kp": "mul-div-basic",
+      "type": "fill",
+      "level": "medium",
+      "stem": "把 54 块糖平均分给 6 个小朋友，每人分到 ____ 块。",
+      "answer": "9",
+      "explain": "求每份是多少，用除法：54 ÷ 6 = 9（块），因为“六九五十四”。"
+    },
+    {
+      "id": "g02-05",
+      "grade": 2,
+      "semester": 1,
+      "kp": "mul-div-basic",
+      "type": "single",
+      "level": "hard",
+      "stem": "把一根彩带对折两次后，每段长 3 米。这根彩带原来长多少米？",
+      "options": [
+        { "key": "A", "text": "6 米", "misconception": "OPERATION_CONFUSION" },
+        { "key": "B", "text": "9 米", "misconception": "COUNT_ERROR" },
+        { "key": "C", "text": "12 米" },
+        { "key": "D", "text": "24 米", "misconception": "COUNT_ERROR" }
+      ],
+      "answer": "C",
+      "explain": "对折一次分成 2 段，对折两次就分成 2 × 2 = 4 段。每段 3 米，原来长 3 × 4 = 12（米）。"
+    },
+    {
+      "id": "g02-06",
+      "grade": 2,
+      "semester": 1,
+      "kp": "add-sub-100",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：45 + 32 = ____",
+      "answer": "77",
+      "explain": "个位相加 5 + 2 = 7，十位相加 4 + 3 = 7，所以结果是 77。"
+    },
+    {
+      "id": "g02-07",
+      "grade": 2,
+      "semester": 1,
+      "kp": "add-sub-100",
+      "type": "single",
+      "level": "medium",
+      "stem": "小明有 53 元，买一本故事书用了 26 元，还剩多少元？",
+      "options": [
+        { "key": "A", "text": "27" },
+        { "key": "B", "text": "37", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "C", "text": "33", "misconception": "SIGN_ERROR" },
+        { "key": "D", "text": "79", "misconception": "OPERATION_CONFUSION" }
+      ],
+      "answer": "A",
+      "explain": "求还剩多少用减法：53 - 26 = 27（元）。个位 3 不够减 6，向十位借 1，13 - 6 = 7；十位 5 - 1 - 2 = 2。"
+    },
+    {
+      "id": "g02-08",
+      "grade": 2,
+      "semester": 1,
+      "kp": "add-sub-100",
+      "type": "fill",
+      "level": "medium",
+      "stem": "计算：58 + 36 = ____",
+      "answer": "94",
+      "explain": "个位 8 + 6 = 14，写 4 向十位进 1；十位 5 + 3 + 1 = 9，所以结果是 94。"
+    },
+    {
+      "id": "g02-09",
+      "grade": 2,
+      "semester": 1,
+      "kp": "add-sub-100",
+      "type": "single",
+      "level": "hard",
+      "stem": "妈妈买了 25 个鸡蛋，第一天用了 8 个，第二天用了 9 个，还剩多少个？",
+      "options": [
+        { "key": "A", "text": "8" },
+        { "key": "B", "text": "17", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "42", "misconception": "OPERATION_CONFUSION" },
+        { "key": "D", "text": "7", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "A",
+      "explain": "先求两天一共用去 8 + 9 = 17（个），再算 25 - 17 = 8（个）。也可以先 25 - 8 = 17，再 17 - 9 = 8。"
+    },
+    {
+      "id": "g02-10",
+      "grade": 2,
+      "semester": 1,
+      "kp": "add-sub-100",
+      "type": "single",
+      "level": "hard",
+      "stem": "一个数减去 28 得 37，这个数是多少？",
+      "options": [
+        { "key": "A", "text": "9", "misconception": "SIGN_ERROR" },
+        { "key": "B", "text": "65" },
+        { "key": "C", "text": "55", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "66", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "B",
+      "explain": "用逆运算，把减去的数加回去：37 + 28 = 65。个位 7 + 8 = 15 写 5 进 1，十位 3 + 2 + 1 = 6，检验 65 - 28 = 37。"
+    },
+    {
+      "id": "g02-11",
+      "grade": 2,
+      "semester": 1,
+      "kp": "length-unit",
+      "type": "fill",
+      "level": "easy",
+      "stem": "1 米 = ____ 厘米",
+      "answer": "100",
+      "explain": "米和厘米之间的进率是 100，所以 1 米 = 100 厘米。"
+    },
+    {
+      "id": "g02-12",
+      "grade": 2,
+      "semester": 1,
+      "kp": "length-unit",
+      "type": "single",
+      "level": "easy",
+      "stem": "一根 1 米长的绳子和一根 90 厘米长的铁丝相比，哪一根更长？",
+      "options": [
+        { "key": "A", "text": "绳子" },
+        { "key": "B", "text": "铁丝", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "一样长", "misconception": "UNIT_ERROR" },
+        { "key": "D", "text": "无法比较", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "先统一单位：1 米 = 100 厘米。100 厘米 > 90 厘米，所以绳子更长。"
+    },
+    {
+      "id": "g02-13",
+      "grade": 2,
+      "semester": 1,
+      "kp": "length-unit",
+      "type": "fill",
+      "level": "medium",
+      "stem": "3 米 = ____ 厘米",
+      "answer": "300",
+      "explain": "1 米 = 100 厘米，3 米就是 3 个 100 厘米，即 300 厘米。"
+    },
+    {
+      "id": "g02-14",
+      "grade": 2,
+      "semester": 1,
+      "kp": "length-unit",
+      "type": "single",
+      "level": "hard",
+      "stem": "一根绳子长 2 米，剪去 60 厘米，还剩多少厘米？",
+      "options": [
+        { "key": "A", "text": "140 厘米" },
+        { "key": "B", "text": "40 厘米", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "198 厘米", "misconception": "UNIT_ERROR" },
+        { "key": "D", "text": "260 厘米", "misconception": "OPERATION_CONFUSION" }
+      ],
+      "answer": "A",
+      "explain": "先把 2 米换成 200 厘米，再相减：200 - 60 = 140（厘米）。"
+    },
+    {
+      "id": "g02-15",
+      "grade": 2,
+      "semester": 1,
+      "kp": "length-unit",
+      "type": "fill",
+      "level": "hard",
+      "stem": "把一根 5 米长的彩带平均剪成 10 段，每段长 ____ 厘米。",
+      "answer": "50",
+      "explain": "先把 5 米换成 500 厘米，再平均分：500 ÷ 10 = 50（厘米）。"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "grade": 8,
+  "items": [
+    {
+      "id": "g08-01",
+      "grade": 8,
+      "semester": 1,
+      "kp": "linear-system",
+      "type": "fill",
+      "level": "easy",
+      "stem": "若 x + y = 5，x - y = 1，则 x = ____",
+      "answer": "3",
+      "explain": "两式相加消去 y：2x = 6，所以 x = 3（两式相减得 2y = 4，y = 2）。"
+    },
+    {
+      "id": "g08-02",
+      "grade": 8,
+      "semester": 1,
+      "kp": "triangle-congruence",
+      "type": "single",
+      "level": "easy",
+      "stem": "等腰三角形的一个底角为 70°，则它的顶角为（　）",
+      "options": [
+        { "key": "A", "text": "40°" },
+        { "key": "B", "text": "70°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "C", "text": "110°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "55°", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "等腰三角形两底角相等，两个底角共 140°，所以顶角 = 180° - 140° = 40°。"
+    },
+    {
+      "id": "g08-03",
+      "grade": 8,
+      "semester": 2,
+      "kp": "quadratic-root",
+      "type": "fill",
+      "level": "easy",
+      "stem": "化简：√18 = ____",
+      "answer": "3√2",
+      "explain": "18 = 9 × 2，所以 √18 = √9 × √2 = 3√2。化简要找出最大的平方数因数。"
+    },
+    {
+      "id": "g08-04",
+      "grade": 8,
+      "semester": 2,
+      "kp": "linear-function",
+      "type": "single",
+      "level": "easy",
+      "stem": "一次函数 y = 2x - 3 的图象与 y 轴的交点坐标是（　）",
+      "options": [
+        { "key": "A", "text": "(0, -3)" },
+        { "key": "B", "text": "(-3, 0)", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "(0, 3)", "misconception": "SIGN_ERROR" },
+        { "key": "D", "text": "(1.5, 0)", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "与 y 轴的交点满足 x = 0，代入得 y = -3，所以交点为 (0, -3)。(1.5, 0) 是与 x 轴的交点。"
+    },
+    {
+      "id": "g08-05",
+      "grade": 8,
+      "semester": 2,
+      "kp": "linear-function",
+      "type": "single",
+      "level": "easy",
+      "stem": "一次函数 y = -2x + 5 的图象与 x 轴的交点坐标是（　）",
+      "options": [
+        { "key": "A", "text": "(0, 5)", "misconception": "OPERATION_CONFUSION" },
+        { "key": "B", "text": "(2.5, 0)" },
+        { "key": "C", "text": "(5, 0)", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "(-2.5, 0)", "misconception": "SIGN_ERROR" }
+      ],
+      "answer": "B",
+      "explain": "与 x 轴的交点满足 y = 0，即 -2x + 5 = 0，解得 x = 2.5，所以交点为 (2.5, 0)。"
+    },
+    {
+      "id": "g08-06",
+      "grade": 8,
+      "semester": 1,
+      "kp": "linear-system",
+      "type": "fill",
+      "level": "medium",
+      "stem": "解方程组：2x + y = 7，x - y = 2，则 y = ____",
+      "answer": "1",
+      "explain": "两式相加得 3x = 9，x = 3；代入 x - y = 2 得 y = 1。检验：2 × 3 + 1 = 7。"
+    },
+    {
+      "id": "g08-07",
+      "grade": 8,
+      "semester": 2,
+      "kp": "quadratic-root",
+      "type": "single",
+      "level": "medium",
+      "stem": "若 √(x - 3) 有意义，则 x 的取值范围是（　）",
+      "options": [
+        { "key": "A", "text": "x > 3", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "B", "text": "x ≥ 3" },
+        { "key": "C", "text": "x ≤ 3", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "D", "text": "x ≥ -3", "misconception": "SIGN_ERROR" }
+      ],
+      "answer": "B",
+      "explain": "二次根式有意义的条件是被开方数非负，即 x - 3 ≥ 0，所以 x ≥ 3，等号可以取到。"
+    },
+    {
+      "id": "g08-08",
+      "grade": 8,
+      "semester": 1,
+      "kp": "triangle-congruence",
+      "type": "fill",
+      "level": "medium",
+      "stem": "等腰三角形的两条边长分别为 3 和 7，则它的周长为 ____",
+      "answer": "17",
+      "explain": "若腰长为 3，则三边为 3、3、7，而 3 + 3 < 7 不能构成三角形；故腰长为 7，三边为 7、7、3，周长 = 17。"
+    },
+    {
+      "id": "g08-09",
+      "grade": 8,
+      "semester": 1,
+      "kp": "linear-system",
+      "type": "single",
+      "level": "medium",
+      "stem": "笼中鸡兔共 10 只，共有 28 只脚，则鸡有（　）",
+      "options": [
+        { "key": "A", "text": "6 只" },
+        { "key": "B", "text": "4 只", "misconception": "OTHER" },
+        { "key": "C", "text": "5 只", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "8 只", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "A",
+      "explain": "设鸡 x 只、兔 y 只，则 x + y = 10，2x + 4y = 28，解得 x = 6，y = 4。4 只是兔的只数。"
+    },
+    {
+      "id": "g08-10",
+      "grade": 8,
+      "semester": 2,
+      "kp": "linear-function",
+      "type": "fill",
+      "level": "medium",
+      "stem": "一次函数 y = kx + 3 的图象经过点 (2, 7)，则 k = ____",
+      "answer": "2",
+      "explain": "把点 (2, 7) 代入得 7 = 2k + 3，所以 2k = 4，k = 2。"
+    },
+    {
+      "id": "g08-11",
+      "grade": 8,
+      "semester": 1,
+      "kp": "linear-system",
+      "type": "fill",
+      "level": "hard",
+      "stem": "已知 x + 2y = 5，2x + y = 7，则 x + y = ____",
+      "answer": "4",
+      "explain": "整体相加：两式相加得 3x + 3y = 12，即 3(x + y) = 12，所以 x + y = 4，不必分别求出 x、y。"
+    },
+    {
+      "id": "g08-12",
+      "grade": 8,
+      "semester": 2,
+      "kp": "linear-function",
+      "type": "single",
+      "level": "hard",
+      "stem": "一次函数 y = (2m - 1)x + 3 中，y 随 x 的增大而减小，则 m 的取值范围是（　）",
+      "options": [
+        { "key": "A", "text": "m > 1/2", "misconception": "SIGN_ERROR" },
+        { "key": "B", "text": "m < 1/2" },
+        { "key": "C", "text": "m ≥ 1/2", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "D", "text": "m < 2", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "B",
+      "explain": "y 随 x 增大而减小，说明一次项系数为负：2m - 1 < 0，解得 m < 1/2。m = 1/2 时函数变为常数函数，不合题意。"
+    },
+    {
+      "id": "g08-13",
+      "grade": 8,
+      "semester": 2,
+      "kp": "quadratic-root",
+      "type": "fill",
+      "level": "hard",
+      "stem": "计算：(√5 + 2)(√5 - 2) = ____",
+      "answer": "1",
+      "explain": "用平方差公式：(√5 + 2)(√5 - 2) = (√5)² - 2² = 5 - 4 = 1。"
+    },
+    {
+      "id": "g08-14",
+      "grade": 8,
+      "semester": 1,
+      "kp": "triangle-congruence",
+      "type": "single",
+      "level": "hard",
+      "stem": "在 △ABC 中，AB = AC，∠A = 40°，BD 平分 ∠ABC 交 AC 于点 D，则 ∠BDC = （　）",
+      "options": [
+        { "key": "A", "text": "75°" },
+        { "key": "B", "text": "70°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "C", "text": "105°", "misconception": "OTHER" },
+        { "key": "D", "text": "110°", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "AB = AC 得 ∠ABC = ∠C = (180° - 40°) ÷ 2 = 70°；BD 平分 ∠ABC，所以 ∠ABD = 35°。∠BDC 是 △ABD 的外角，等于 ∠A + ∠ABD = 40° + 35° = 75°。"
+    },
+    {
+      "id": "g08-15",
+      "grade": 8,
+      "semester": 2,
+      "kp": "linear-function",
+      "type": "fill",
+      "level": "hard",
+      "stem": "若一次函数 y = kx + b 的图象与直线 y = -2x + 1 平行，且经过点 (0, 3)，则 k + b = ____",
+      "answer": "1",
+      "explain": "两直线平行则 k 相同，k = -2；图象过 (0, 3) 得 b = 3。所以 k + b = -2 + 3 = 1。"
+    }
+  ]
+}

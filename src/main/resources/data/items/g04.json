@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "grade": 4,
+  "items": [
+    {
+      "id": "g04-01",
+      "grade": 4,
+      "semester": 1,
+      "kp": "large-number",
+      "type": "fill",
+      "level": "easy",
+      "stem": "一个数由 3 个千万、5 个十万和 6 个千组成，这个数写作 ____。",
+      "answer": "30506000",
+      "explain": "千万位写 3，十万位写 5，千位写 6，其余各数位都写 0，所以这个数写作 30506000。"
+    },
+    {
+      "id": "g04-02",
+      "grade": 4,
+      "semester": 1,
+      "kp": "large-number",
+      "type": "single",
+      "level": "easy",
+      "stem": "把 384000 四舍五入到万位，约是多少？",
+      "options": [
+        { "key": "A", "text": "39 万", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "B", "text": "384 万", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "38 万" },
+        { "key": "D", "text": "40 万", "misconception": "OTHER" }
+      ],
+      "answer": "C",
+      "explain": "384000 的千位是 4，小于 5 要舍去，万位后面的数全部改写成 0，所以约是 38 万。"
+    },
+    {
+      "id": "g04-03",
+      "grade": 4,
+      "semester": 1,
+      "kp": "large-number",
+      "type": "fill",
+      "level": "medium",
+      "stem": "由 7 个亿、4 个千万和 9 个万组成的数写作 ____。",
+      "answer": "740090000",
+      "explain": "7 个亿是 700000000，4 个千万是 40000000，9 个万是 90000，三部分合起来是 740090000。"
+    },
+    {
+      "id": "g04-04",
+      "grade": 4,
+      "semester": 1,
+      "kp": "large-number",
+      "type": "single",
+      "level": "medium",
+      "stem": "把 40500000 改写成用“万”作单位的数是多少？",
+      "options": [
+        { "key": "A", "text": "405 万", "misconception": "UNIT_ERROR" },
+        { "key": "B", "text": "40500 万", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "4.05 万", "misconception": "UNIT_ERROR" },
+        { "key": "D", "text": "4050 万" }
+      ],
+      "answer": "D",
+      "explain": "40500000 的末尾有 4 个 0，去掉这 4 个 0 再添上“万”字，就是 4050 万。"
+    },
+    {
+      "id": "g04-05",
+      "grade": 4,
+      "semester": 1,
+      "kp": "large-number",
+      "type": "single",
+      "level": "hard",
+      "stem": "一个数省略万位后面的尾数约是 7 万，这个数最大是多少？",
+      "options": [
+        { "key": "A", "text": "74999" },
+        { "key": "B", "text": "69999", "misconception": "OTHER" },
+        { "key": "C", "text": "75000", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "79999", "misconception": "DOMAIN_OVERLOOK" }
+      ],
+      "answer": "A",
+      "explain": "要约成 7 万，千位上最大只能是 4，后面的百位、十位、个位都取 9，所以这个数最大是 74999。"
+    },
+    {
+      "id": "g04-06",
+      "grade": 4,
+      "semester": 1,
+      "kp": "angle-geometry",
+      "type": "fill",
+      "level": "easy",
+      "stem": "钟面上 6 时整，时针与分针所成的角是 ____ °。",
+      "answer": "180",
+      "explain": "6 时整时针指向 6，分针指向 12，两针方向相反，所成的角是平角 180°。"
+    },
+    {
+      "id": "g04-07",
+      "grade": 4,
+      "semester": 1,
+      "kp": "angle-geometry",
+      "type": "single",
+      "level": "easy",
+      "stem": "钟面上 3 时整，时针与分针所成的角是多少度？",
+      "options": [
+        { "key": "A", "text": "60°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "90°" },
+        { "key": "C", "text": "120°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "180°", "misconception": "GEOMETRY_MISREAD" }
+      ],
+      "answer": "B",
+      "explain": "3 时整时针指向 3，分针指向 12，两针相隔 3 个大格；每个大格是 30°，3 × 30° = 90°。"
+    },
+    {
+      "id": "g04-08",
+      "grade": 4,
+      "semester": 1,
+      "kp": "angle-geometry",
+      "type": "fill",
+      "level": "medium",
+      "stem": "∠1 与 ∠2 拼成一个平角，已知 ∠1 = 55°，那么 ∠2 = ____ °。",
+      "answer": "125",
+      "explain": "平角是 180°，所以 ∠2 = 180° - 55° = 125°。"
+    },
+    {
+      "id": "g04-09",
+      "grade": 4,
+      "semester": 1,
+      "kp": "angle-geometry",
+      "type": "single",
+      "level": "hard",
+      "stem": "用一副三角尺可以拼出的角是下面哪一个？",
+      "options": [
+        { "key": "A", "text": "100°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "130°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "C", "text": "160°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "105°" }
+      ],
+      "answer": "D",
+      "explain": "一副三角尺的角有 30°、45°、60°、90°，其中 45° + 60° = 105°；100°、130°、160° 都拼不出来。"
+    },
+    {
+      "id": "g04-10",
+      "grade": 4,
+      "semester": 1,
+      "kp": "angle-geometry",
+      "type": "fill",
+      "level": "hard",
+      "stem": "∠1 与 ∠2 组成一个平角，∠1 比 ∠2 大 40°，那么 ∠2 = ____ °。",
+      "answer": "70",
+      "explain": "两角的和是 180°，去掉相差的 40° 后是 140°，平均分成两份，∠2 = 140° ÷ 2 = 70°。"
+    },
+    {
+      "id": "g04-11",
+      "grade": 4,
+      "semester": 1,
+      "kp": "mixed-operation",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：120 - 36 ÷ 6 = ____。",
+      "answer": "114",
+      "explain": "先算除法：36 ÷ 6 = 6；再算减法：120 - 6 = 114。"
+    },
+    {
+      "id": "g04-12",
+      "grade": 4,
+      "semester": 1,
+      "kp": "mixed-operation",
+      "type": "single",
+      "level": "medium",
+      "stem": "计算 480 ÷ [(12 + 4) × 3] 的结果是多少？",
+      "options": [
+        { "key": "A", "text": "40", "misconception": "ORDER_ERROR" },
+        { "key": "B", "text": "10" },
+        { "key": "C", "text": "120", "misconception": "ORDER_ERROR" },
+        { "key": "D", "text": "30", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "B",
+      "explain": "先算小括号：12 + 4 = 16；再算中括号：16 × 3 = 48；最后 480 ÷ 48 = 10。"
+    },
+    {
+      "id": "g04-13",
+      "grade": 4,
+      "semester": 1,
+      "kp": "mixed-operation",
+      "type": "fill",
+      "level": "medium",
+      "stem": "计算：(36 + 64) × 25 = ____。",
+      "answer": "2500",
+      "explain": "先算括号：36 + 64 = 100；再算 100 × 25 = 2500。"
+    },
+    {
+      "id": "g04-14",
+      "grade": 4,
+      "semester": 2,
+      "kp": "mixed-operation",
+      "type": "single",
+      "level": "hard",
+      "stem": "计算 99 × 46 + 46 的结果是多少？",
+      "options": [
+        { "key": "A", "text": "4600" },
+        { "key": "B", "text": "4554", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "4646", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "4500", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "A",
+      "explain": "把 46 看成 46 × 1，用乘法分配律：99 × 46 + 46 = (99 + 1) × 46 = 100 × 46 = 4600。"
+    },
+    {
+      "id": "g04-15",
+      "grade": 4,
+      "semester": 2,
+      "kp": "mixed-operation",
+      "type": "single",
+      "level": "hard",
+      "stem": "计算 125 × 88 时，下面哪种算法正确？",
+      "options": [
+        { "key": "A", "text": "125 × 80 + 8", "misconception": "FORMULA_MISUSE" },
+        { "key": "B", "text": "125 × 8 × 8", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "125 × 80 + 125 × 8" },
+        { "key": "D", "text": "125 × 80 + 125", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "C",
+      "explain": "125 × 88 = 125 × (80 + 8) = 125 × 80 + 125 × 8 = 11000。A 少乘了 125，B 把 88 错看成 8 × 8，D 只加了一个 125。"
+    }
+  ]
+}

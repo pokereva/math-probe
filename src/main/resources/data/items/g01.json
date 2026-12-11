@@ -1,0 +1,231 @@
+{
+  "version": "1.0",
+  "grade": 1,
+  "items": [
+    {
+      "id": "g01-01",
+      "grade": 1,
+      "semester": 1,
+      "kp": "add-sub-20",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：8 + 5 = ____",
+      "answer": "13",
+      "explain": "8 + 5 = 13。凑十法：8 凑成 10 需要 2，5 分成 2 和 3，10 + 3 = 13。"
+    },
+    {
+      "id": "g01-02",
+      "grade": 1,
+      "semester": 1,
+      "kp": "add-sub-20",
+      "type": "single",
+      "level": "easy",
+      "stem": "小明有 3 个苹果，妈妈又给了他 4 个，现在一共有几个苹果？",
+      "options": [
+        { "key": "A", "text": "6", "misconception": "COUNT_ERROR" },
+        { "key": "B", "text": "7" },
+        { "key": "C", "text": "8", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "12", "misconception": "OPERATION_CONFUSION" }
+      ],
+      "answer": "B",
+      "explain": "求“一共”用加法：3 + 4 = 7（个）。"
+    },
+    {
+      "id": "g01-03",
+      "grade": 1,
+      "semester": 1,
+      "kp": "add-sub-20",
+      "type": "fill",
+      "level": "medium",
+      "stem": "计算：17 - 9 = ____",
+      "answer": "8",
+      "explain": "17 - 9 = 8。破十法：10 - 9 = 1，1 + 7 = 8。"
+    },
+    {
+      "id": "g01-04",
+      "grade": 1,
+      "semester": 1,
+      "kp": "add-sub-20",
+      "type": "single",
+      "level": "medium",
+      "stem": "树上有 14 只小鸟，飞走了 6 只，还剩几只？",
+      "options": [
+        { "key": "A", "text": "8" },
+        { "key": "B", "text": "9", "misconception": "COUNT_ERROR" },
+        { "key": "C", "text": "7", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "20", "misconception": "OPERATION_CONFUSION" }
+      ],
+      "answer": "A",
+      "explain": "求“还剩”用减法：14 - 6 = 8（只）。"
+    },
+    {
+      "id": "g01-05",
+      "grade": 1,
+      "semester": 1,
+      "kp": "add-sub-20",
+      "type": "single",
+      "level": "hard",
+      "stem": "一个数加上 7 等于 15，这个数是多少？",
+      "options": [
+        { "key": "A", "text": "7", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "B", "text": "8" },
+        { "key": "C", "text": "9", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "22", "misconception": "OPERATION_CONFUSION" }
+      ],
+      "answer": "B",
+      "explain": "逆运算：15 - 7 = 8。检验：8 + 7 = 15。"
+    },
+    {
+      "id": "g01-06",
+      "grade": 1,
+      "semester": 2,
+      "kp": "number-recognition",
+      "type": "single",
+      "level": "easy",
+      "stem": "在 13、8、20、11 这四个数中，最大的数是哪一个？",
+      "options": [
+        { "key": "A", "text": "13" },
+        { "key": "B", "text": "8", "misconception": "COUNT_ERROR" },
+        { "key": "C", "text": "20" },
+        { "key": "D", "text": "11", "misconception": "COUNT_ERROR" }
+      ],
+      "answer": "C",
+      "explain": "比较十位：20 的十位是 2，其余都是 1，所以 20 最大。"
+    },
+    {
+      "id": "g01-07",
+      "grade": 1,
+      "semester": 2,
+      "kp": "number-recognition",
+      "type": "single",
+      "level": "medium",
+      "stem": "和 12 相邻的两个数是哪一组？",
+      "options": [
+        { "key": "A", "text": "10 和 11", "misconception": "COUNT_ERROR" },
+        { "key": "B", "text": "11 和 13" },
+        { "key": "C", "text": "12 和 13", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "13 和 14", "misconception": "COUNT_ERROR" }
+      ],
+      "answer": "B",
+      "explain": "相邻就是前一个和后一个：12 的前面是 11，后面是 13。"
+    },
+    {
+      "id": "g01-08",
+      "grade": 1,
+      "semester": 2,
+      "kp": "number-recognition",
+      "type": "fill",
+      "level": "medium",
+      "stem": "在 15 中，“1”表示 ____ 个十。",
+      "answer": "1",
+      "explain": "15 的十位是 1，表示 1 个十；个位是 5，表示 5 个一。"
+    },
+    {
+      "id": "g01-09",
+      "grade": 1,
+      "semester": 2,
+      "kp": "number-recognition",
+      "type": "fill",
+      "level": "easy",
+      "stem": "比 9 大 1 的数是 ____。",
+      "answer": "10",
+      "explain": "9 再添 1 就是 10。"
+    },
+    {
+      "id": "g01-10",
+      "grade": 1,
+      "semester": 2,
+      "kp": "number-recognition",
+      "type": "single",
+      "level": "hard",
+      "stem": "从 1 开始一个一个地数，数到 20，一共数了多少个数？",
+      "options": [
+        { "key": "A", "text": "18", "misconception": "COUNT_ERROR" },
+        { "key": "B", "text": "19", "misconception": "COUNT_ERROR" },
+        { "key": "C", "text": "20" },
+        { "key": "D", "text": "21", "misconception": "COUNT_ERROR" }
+      ],
+      "answer": "C",
+      "explain": "从 1 到 20 每个整数都要数一次，共 20 个数。"
+    },
+    {
+      "id": "g01-11",
+      "grade": 1,
+      "semester": 2,
+      "kp": "shape-basic",
+      "type": "single",
+      "level": "easy",
+      "stem": "下面哪种图形正好有 4 条边？",
+      "options": [
+        { "key": "A", "text": "三角形", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "正方形" },
+        { "key": "C", "text": "圆", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "五边形", "misconception": "GEOMETRY_MISREAD" }
+      ],
+      "answer": "B",
+      "explain": "正方形有 4 条边；三角形 3 条边，五边形 5 条边，圆没有直的边。"
+    },
+    {
+      "id": "g01-12",
+      "grade": 1,
+      "semester": 2,
+      "kp": "shape-basic",
+      "type": "single",
+      "level": "easy",
+      "stem": "一个长方形有几条边？",
+      "options": [
+        { "key": "A", "text": "3 条", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "4 条" },
+        { "key": "C", "text": "5 条", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "6 条", "misconception": "GEOMETRY_MISREAD" }
+      ],
+      "answer": "B",
+      "explain": "长方形有两条长边和两条短边，共 4 条边。"
+    },
+    {
+      "id": "g01-13",
+      "grade": 1,
+      "semester": 2,
+      "kp": "shape-basic",
+      "type": "fill",
+      "level": "medium",
+      "stem": "一个正方形有 ____ 个角。",
+      "answer": "4",
+      "explain": "正方形的四个顶点处各有一个直角，共 4 个角。"
+    },
+    {
+      "id": "g01-14",
+      "grade": 1,
+      "semester": 2,
+      "kp": "shape-basic",
+      "type": "single",
+      "level": "medium",
+      "stem": "下面哪一个不是平面图形？",
+      "options": [
+        { "key": "A", "text": "圆形", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "三角形", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "C", "text": "正方体" },
+        { "key": "D", "text": "长方形", "misconception": "GEOMETRY_MISREAD" }
+      ],
+      "answer": "C",
+      "explain": "正方体有长、宽、高三个方向，是立体图形；其余三个都画在平面上。"
+    },
+    {
+      "id": "g01-15",
+      "grade": 1,
+      "semester": 2,
+      "kp": "shape-basic",
+      "type": "single",
+      "level": "hard",
+      "stem": "用小棒搭三角形，搭 1 个用 3 根。如果两个三角形完全分开来搭，一共需要多少根小棒？",
+      "options": [
+        { "key": "A", "text": "5 根", "misconception": "COUNT_ERROR" },
+        { "key": "B", "text": "6 根" },
+        { "key": "C", "text": "7 根", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "8 根", "misconception": "COUNT_ERROR" }
+      ],
+      "answer": "B",
+      "explain": "两个三角形分开搭、不共用边，需要 3 + 3 = 6 根。"
+    }
+  ]
+}

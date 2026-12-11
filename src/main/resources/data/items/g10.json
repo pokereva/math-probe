@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "grade": 10,
+  "items": [
+    {
+      "id": "g10-01",
+      "grade": 10,
+      "semester": 1,
+      "kp": "set-logic",
+      "type": "fill",
+      "level": "easy",
+      "stem": "已知集合 A = {1, 2, 3, 4}，B = {3, 4, 5}，则 A ∩ B 中元素的个数为 ____。",
+      "answer": "2",
+      "explain": "A 与 B 的公共元素是 3 和 4，所以 A ∩ B = {3, 4}，共 2 个元素。"
+    },
+    {
+      "id": "g10-02",
+      "grade": 10,
+      "semester": 1,
+      "kp": "set-logic",
+      "type": "single",
+      "level": "medium",
+      "stem": "命题“∀x ∈ R，x² + 1 ≥ 1”的否定是（　）",
+      "options": [
+        { "key": "A", "text": "∀x ∈ R，x² + 1 < 1", "misconception": "OPERATION_CONFUSION" },
+        { "key": "B", "text": "∃x ∈ R，x² + 1 < 1" },
+        { "key": "C", "text": "∃x ∈ R，x² + 1 ≥ 1", "misconception": "FORMULA_MISUSE" },
+        { "key": "D", "text": "∀x ∈ R，x² + 1 ≤ 1", "misconception": "OTHER" }
+      ],
+      "answer": "B",
+      "explain": "全称命题的否定是存在命题，同时要否定结论：≥ 的否定是 <，所以否定为“∃x ∈ R，x² + 1 < 1”。"
+    },
+    {
+      "id": "g10-03",
+      "grade": 10,
+      "semester": 1,
+      "kp": "set-logic",
+      "type": "fill",
+      "level": "medium",
+      "stem": "已知集合 A = {x | x² = x}，则 A 中所有元素之和为 ____。",
+      "answer": "1",
+      "explain": "由 x² = x 得 x(x - 1) = 0，即 x = 0 或 x = 1，所以 A = {0, 1}，元素之和为 0 + 1 = 1。"
+    },
+    {
+      "id": "g10-04",
+      "grade": 10,
+      "semester": 1,
+      "kp": "set-logic",
+      "type": "single",
+      "level": "hard",
+      "stem": "已知集合 A = {x | x ≤ a}，B = {x | x ≥ -1}，若 A ∩ B = ∅，则实数 a 的取值范围是（　）",
+      "options": [
+        { "key": "A", "text": "a < -1" },
+        { "key": "B", "text": "a ≤ -1", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "C", "text": "a > -1", "misconception": "SIGN_ERROR" },
+        { "key": "D", "text": "a ≥ -1", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "A ∩ B 中的元素要同时满足 x ≤ a 与 x ≥ -1，交集为空必须 a < -1；若 a = -1，则 -1 同时属于 A、B，交集不为空。"
+    },
+    {
+      "id": "g10-05",
+      "grade": 10,
+      "semester": 1,
+      "kp": "function-concept",
+      "type": "fill",
+      "level": "easy",
+      "stem": "已知函数 f(x) = 3x - 2，则 f(2) = ____。",
+      "answer": "4",
+      "explain": "把 x = 2 代入解析式：f(2) = 3 × 2 - 2 = 4。"
+    },
+    {
+      "id": "g10-06",
+      "grade": 10,
+      "semester": 1,
+      "kp": "function-concept",
+      "type": "fill",
+      "level": "medium",
+      "stem": "已知 f(x) 是定义在 R 上的奇函数，且 f(1) = 2，则 f(-1) = ____。",
+      "answer": "-2",
+      "explain": "奇函数满足 f(-x) = -f(x)，所以 f(-1) = -f(1) = -2。"
+    },
+    {
+      "id": "g10-07",
+      "grade": 10,
+      "semester": 1,
+      "kp": "function-concept",
+      "type": "single",
+      "level": "hard",
+      "stem": "已知 f(x) = ax³ + bx + 1，且 f(2) = 5，则 f(-2) = （　）",
+      "options": [
+        { "key": "A", "text": "-3" },
+        { "key": "B", "text": "3", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "5", "misconception": "OPERATION_CONFUSION" },
+        { "key": "D", "text": "-5", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "由 f(2) = 8a + 2b + 1 = 5 得 8a + 2b = 4；而 f(-2) = -8a - 2b + 1 = -4 + 1 = -3。"
+    },
+    {
+      "id": "g10-08",
+      "grade": 10,
+      "semester": 1,
+      "kp": "function-concept",
+      "type": "single",
+      "level": "hard",
+      "stem": "若函数 f(x) = x² - 2ax + 3 在区间 [1, +∞) 上单调递增，则实数 a 的取值范围是（　）",
+      "options": [
+        { "key": "A", "text": "a ≤ 1" },
+        { "key": "B", "text": "a ≥ 1", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "a < 1", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "D", "text": "a > 1", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "图象开口向上，对称轴为 x = a，函数在 [a, +∞) 上递增，故需 a ≤ 1；a = 1 时在 [1, +∞) 上同样递增。"
+    },
+    {
+      "id": "g10-09",
+      "grade": 10,
+      "semester": 1,
+      "kp": "trig-basic",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：cos 60° + sin 30° = ____。",
+      "answer": "1",
+      "explain": "cos 60° = 1/2，sin 30° = 1/2，相加得 1/2 + 1/2 = 1。"
+    },
+    {
+      "id": "g10-10",
+      "grade": 10,
+      "semester": 1,
+      "kp": "trig-basic",
+      "type": "single",
+      "level": "easy",
+      "stem": "若 sin α = 3/5，且 α 为第一象限角，则 cos α = （　）",
+      "options": [
+        { "key": "A", "text": "4/5" },
+        { "key": "B", "text": "-4/5", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "3/4", "misconception": "FORMULA_MISUSE" },
+        { "key": "D", "text": "5/4", "misconception": "FORMULA_MISUSE" }
+      ],
+      "answer": "A",
+      "explain": "由 sin²α + cos²α = 1 得 cos²α = 1 - 9/25 = 16/25；α 在第一象限，cos α > 0，故 cos α = 4/5。"
+    },
+    {
+      "id": "g10-11",
+      "grade": 10,
+      "semester": 1,
+      "kp": "trig-basic",
+      "type": "fill",
+      "level": "medium",
+      "stem": "计算：cos 120° = ____。",
+      "answer": "-1/2",
+      "explain": "cos 120° = cos(180° - 60°) = -cos 60° = -1/2。"
+    },
+    {
+      "id": "g10-12",
+      "grade": 10,
+      "semester": 1,
+      "kp": "trig-basic",
+      "type": "single",
+      "level": "hard",
+      "stem": "把函数 y = sin(2x + π/6) 的图象向左平移 π/6 个单位长度，所得图象的一条对称轴是（　）",
+      "options": [
+        { "key": "A", "text": "x = π/2" },
+        { "key": "B", "text": "x = π/4", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "C", "text": "x = π/3", "misconception": "FORMULA_MISUSE" },
+        { "key": "D", "text": "x = π/6", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "左移后 y = sin[2(x + π/6) + π/6] = sin(2x + π/2) = cos 2x，对称轴满足 2x = kπ，即 x = kπ/2，取 k = 1 得 x = π/2。"
+    },
+    {
+      "id": "g10-13",
+      "grade": 10,
+      "semester": 2,
+      "kp": "vector-plane",
+      "type": "fill",
+      "level": "easy",
+      "stem": "已知向量 a = (3, -4)，则 |a| = ____。",
+      "answer": "5",
+      "explain": "由模长公式：|a| = √(3² + (-4)²) = √25 = 5。"
+    },
+    {
+      "id": "g10-14",
+      "grade": 10,
+      "semester": 2,
+      "kp": "vector-plane",
+      "type": "fill",
+      "level": "medium",
+      "stem": "已知向量 a = (2, 1)，b = (1, -1)，则 a·b = ____。",
+      "answer": "1",
+      "explain": "坐标形式的数量积为对应坐标相乘再相加：a·b = 2 × 1 + 1 × (-1) = 1。"
+    },
+    {
+      "id": "g10-15",
+      "grade": 10,
+      "semester": 2,
+      "kp": "vector-plane",
+      "type": "single",
+      "level": "hard",
+      "stem": "已知 |a| = 2，|b| = 3，且 a 与 b 的夹角为 60°，则 |a + b| = （　）",
+      "options": [
+        { "key": "A", "text": "√19" },
+        { "key": "B", "text": "√13", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "19", "misconception": "NO_SIMPLIFY" },
+        { "key": "D", "text": "√7", "misconception": "SIGN_ERROR" }
+      ],
+      "answer": "A",
+      "explain": "|a + b|² = |a|² + 2a·b + |b|² = 4 + 2 × 2 × 3 × cos 60° + 9 = 19，所以 |a + b| = √19。"
+    }
+  ]
+}

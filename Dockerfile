@@ -9,6 +9,10 @@ COPY pom.xml .
 RUN mvn -B -q -DskipTests dependency:go-offline
 
 COPY src ./src
+# 构建期自检：题库资源必须在上下文里（.gitignore/.dockerignore 误伤过这里）
+RUN test -f src/main/resources/data/knowledge-points.json \
+    && test -n "$(ls src/main/resources/data/items 2>/dev/null)" \
+    || (echo "题库资源缺失：src/main/resources/data 未进入构建上下文" >&2; exit 1)
 RUN mvn -B -q -DskipTests package
 
 # ---------- 运行阶段 ----------

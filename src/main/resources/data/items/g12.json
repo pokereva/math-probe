@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "grade": 12,
+  "items": [
+    {
+      "id": "g12-01",
+      "grade": 12,
+      "semester": 1,
+      "kp": "derivative",
+      "type": "fill",
+      "level": "easy",
+      "stem": "已知函数 f(x) = x³，则 f'(1) = ____。",
+      "answer": "3",
+      "explain": "f'(x) = 3x²，代入 x = 1 得 f'(1) = 3。"
+    },
+    {
+      "id": "g12-02",
+      "grade": 12,
+      "semester": 1,
+      "kp": "derivative",
+      "type": "single",
+      "level": "medium",
+      "stem": "曲线 y = x² 在点 (1, 1) 处的切线斜率为（　）",
+      "options": [
+        { "key": "A", "text": "2" },
+        { "key": "B", "text": "1", "misconception": "FORMULA_MISUSE" },
+        { "key": "C", "text": "4", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "1/2", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "y' = 2x，在 x = 1 处 y' = 2，即曲线在该点切线的斜率为 2。"
+    },
+    {
+      "id": "g12-03",
+      "grade": 12,
+      "semester": 1,
+      "kp": "derivative",
+      "type": "fill",
+      "level": "medium",
+      "stem": "已知函数 f(x) = x³ - 3x，则 f'(1) = ____。",
+      "answer": "0",
+      "explain": "f'(x) = 3x² - 3，代入 x = 1 得 f'(1) = 3 - 3 = 0。"
+    },
+    {
+      "id": "g12-04",
+      "grade": 12,
+      "semester": 1,
+      "kp": "derivative",
+      "type": "single",
+      "level": "hard",
+      "stem": "若函数 f(x) = x³ - ax 在 R 上单调递增，则实数 a 的取值范围是（　）",
+      "options": [
+        { "key": "A", "text": "a ≤ 0" },
+        { "key": "B", "text": "a ≥ 0", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "a < 0", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "D", "text": "a > 0", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "f'(x) = 3x² - a，在 R 上单调递增需 f'(x) ≥ 0 恒成立，即 a ≤ 3x² 对任意 x 成立，故 a ≤ 0。"
+    },
+    {
+      "id": "g12-05",
+      "grade": 12,
+      "semester": 1,
+      "kp": "conic-section",
+      "type": "fill",
+      "level": "easy",
+      "stem": "椭圆 x²/9 + y²/5 = 1 的焦距为 ____。",
+      "answer": "4",
+      "explain": "a² = 9，b² = 5，c² = a² - b² = 4，c = 2，焦距 2c = 4。"
+    },
+    {
+      "id": "g12-06",
+      "grade": 12,
+      "semester": 1,
+      "kp": "conic-section",
+      "type": "single",
+      "level": "medium",
+      "stem": "抛物线 y² = 8x 的焦点坐标为（　）",
+      "options": [
+        { "key": "A", "text": "(2, 0)" },
+        { "key": "B", "text": "(4, 0)", "misconception": "FORMULA_MISUSE" },
+        { "key": "C", "text": "(0, 2)", "misconception": "ORDER_ERROR" },
+        { "key": "D", "text": "(1, 0)", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "A",
+      "explain": "由 y² = 8x 得 2p = 8，p = 4，焦点为 (p/2, 0)，即 (2, 0)。"
+    },
+    {
+      "id": "g12-07",
+      "grade": 12,
+      "semester": 1,
+      "kp": "conic-section",
+      "type": "fill",
+      "level": "medium",
+      "stem": "双曲线 x²/4 - y²/12 = 1 的离心率为 ____。",
+      "answer": "2",
+      "explain": "a² = 4，b² = 12，c² = a² + b² = 16，c = 4，故离心率 e = c/a = 4/2 = 2。"
+    },
+    {
+      "id": "g12-08",
+      "grade": 12,
+      "semester": 1,
+      "kp": "conic-section",
+      "type": "single",
+      "level": "hard",
+      "stem": "抛物线 y² = 4x 上一点 P 到焦点的距离为 3，则点 P 的横坐标为（　）",
+      "options": [
+        { "key": "A", "text": "2" },
+        { "key": "B", "text": "3", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "C", "text": "1", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "4", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "抛物线 y² = 4x 的准线为 x = -1，由定义知 P 到焦点的距离等于到准线的距离，即 x + 1 = 3，得 x = 2。"
+    },
+    {
+      "id": "g12-09",
+      "grade": 12,
+      "semester": 2,
+      "kp": "probability-advanced",
+      "type": "fill",
+      "level": "easy",
+      "stem": "从 5 名同学中任选 2 名参加活动，不同的选法共有 ____ 种。",
+      "answer": "10",
+      "explain": "选人不计顺序，用组合数：5 × 4 ÷ (2 × 1) = 10，共 10 种选法。"
+    },
+    {
+      "id": "g12-10",
+      "grade": 12,
+      "semester": 2,
+      "kp": "probability-advanced",
+      "type": "single",
+      "level": "easy",
+      "stem": "连续抛掷一枚质地均匀的硬币两次，两次都出现正面的概率为（　）",
+      "options": [
+        { "key": "A", "text": "1/4" },
+        { "key": "B", "text": "1/2", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "1/3", "misconception": "COUNT_ERROR" },
+        { "key": "D", "text": "3/4", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "两次抛掷相互独立，每次出现正面的概率都是 1/2，故两次都为正面的概率为 1/2 × 1/2 = 1/4。"
+    },
+    {
+      "id": "g12-11",
+      "grade": 12,
+      "semester": 2,
+      "kp": "probability-advanced",
+      "type": "fill",
+      "level": "medium",
+      "stem": "(x + 1/x)⁴ 的展开式中常数项为 ____。",
+      "answer": "6",
+      "explain": "展开式通项中 x 的指数为 4 - r - r = 4 - 2r，令其为 0 得 r = 2，常数项为 C(4, 2) = 6。"
+    },
+    {
+      "id": "g12-12",
+      "grade": 12,
+      "semester": 2,
+      "kp": "probability-advanced",
+      "type": "single",
+      "level": "hard",
+      "stem": "(2x - 1)⁵ 的展开式中 x³ 项的系数为（　）",
+      "options": [
+        { "key": "A", "text": "80" },
+        { "key": "B", "text": "-80", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "40", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "10", "misconception": "FORMULA_MISUSE" }
+      ],
+      "answer": "A",
+      "explain": "x³ 项对应 r = 2，系数为 C(5, 2) × 2³ × (-1)² = 10 × 8 = 80。"
+    },
+    {
+      "id": "g12-13",
+      "grade": 12,
+      "semester": 2,
+      "kp": "complex-number",
+      "type": "single",
+      "level": "hard",
+      "stem": "已知复数 z 满足 |z - 2i| = 1，则 |z| 的最大值为（　）",
+      "options": [
+        { "key": "A", "text": "3" },
+        { "key": "B", "text": "2", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "C", "text": "1", "misconception": "OTHER" },
+        { "key": "D", "text": "5", "misconception": "OPERATION_CONFUSION" }
+      ],
+      "answer": "A",
+      "explain": "z 对应的点在以 (0, 2) 为圆心、1 为半径的圆上，|z| 是该点到原点的距离，最大值为 2 + 1 = 3。"
+    },
+    {
+      "id": "g12-14",
+      "grade": 12,
+      "semester": 2,
+      "kp": "complex-number",
+      "type": "single",
+      "level": "easy",
+      "stem": "已知复数 z 满足 z(1 + i) = 2，则 z = （　）",
+      "options": [
+        { "key": "A", "text": "1 - i" },
+        { "key": "B", "text": "1 + i", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "-1 + i", "misconception": "SIGN_ERROR" },
+        { "key": "D", "text": "2 - 2i", "misconception": "NO_SIMPLIFY" }
+      ],
+      "answer": "A",
+      "explain": "z = 2/(1 + i) = 2(1 - i)/[(1 + i)(1 - i)] = 2(1 - i)/2 = 1 - i。"
+    },
+    {
+      "id": "g12-15",
+      "grade": 12,
+      "semester": 2,
+      "kp": "complex-number",
+      "type": "fill",
+      "level": "hard",
+      "stem": "已知复数 z 与其共轭复数之和为 4，之差为 2i，则 |z| = ____。",
+      "answer": "√5",
+      "explain": "设 z = a + bi（a，b ∈ R），则 z 与共轭复数之和为 2a = 4，之差为 2bi = 2i，得 a = 2，b = 1，故 |z| = √(4 + 1) = √5。"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "grade": 7,
+  "items": [
+    {
+      "id": "g07-01",
+      "grade": 7,
+      "semester": 1,
+      "kp": "rational-number",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：(-3) + 5 - (-2) = ____",
+      "answer": "4",
+      "explain": "减去一个负数等于加上它的相反数，原式 = -3 + 5 + 2。先算 -3 + 5 = 2，再算 2 + 2 = 4。"
+    },
+    {
+      "id": "g07-02",
+      "grade": 7,
+      "semester": 1,
+      "kp": "linear-equation",
+      "type": "fill",
+      "level": "easy",
+      "stem": "解方程：3x - 5 = 7，则 x = ____",
+      "answer": "4",
+      "explain": "移项得 3x = 7 + 5 = 12，两边同除以 3 得 x = 4。检验：3 × 4 - 5 = 7。"
+    },
+    {
+      "id": "g07-03",
+      "grade": 7,
+      "semester": 1,
+      "kp": "algebraic-expression",
+      "type": "single",
+      "level": "easy",
+      "stem": "合并同类项：3a - 5a + 2a 的结果是（　）",
+      "options": [
+        { "key": "A", "text": "0" },
+        { "key": "B", "text": "4a", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "-4a", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "a", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "系数相加：3 - 5 + 2 = 0，所以结果是 0·a = 0，不是 0 个字母就写成 a。"
+    },
+    {
+      "id": "g07-04",
+      "grade": 7,
+      "semester": 2,
+      "kp": "line-angle",
+      "type": "single",
+      "level": "easy",
+      "stem": "两条直线相交，∠1 与 ∠2 是对顶角。若 ∠1 = 65°，则 ∠2 = （　）",
+      "options": [
+        { "key": "A", "text": "25°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "65°" },
+        { "key": "C", "text": "115°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "130°", "misconception": "OTHER" }
+      ],
+      "answer": "B",
+      "explain": "对顶角相等，所以 ∠2 = ∠1 = 65°。115° 是与 ∠1 相邻的邻补角。"
+    },
+    {
+      "id": "g07-05",
+      "grade": 7,
+      "semester": 1,
+      "kp": "rational-number",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：(-2)³ - (-1)² = ____",
+      "answer": "-9",
+      "explain": "先算乘方：(-2)³ = -8，(-1)² = 1，所以原式 = -8 - 1 = -9。"
+    },
+    {
+      "id": "g07-06",
+      "grade": 7,
+      "semester": 1,
+      "kp": "linear-equation",
+      "type": "fill",
+      "level": "medium",
+      "stem": "解方程：2(x - 3) = x + 1，则 x = ____",
+      "answer": "7",
+      "explain": "去括号得 2x - 6 = x + 1，移项得 2x - x = 1 + 6，所以 x = 7。"
+    },
+    {
+      "id": "g07-07",
+      "grade": 7,
+      "semester": 1,
+      "kp": "rational-number",
+      "type": "fill",
+      "level": "medium",
+      "stem": "计算：(-1/2) ÷ (-3/4) = ____",
+      "answer": "2/3",
+      "explain": "除以一个数等于乘它的倒数：(-1/2) × (-4/3) = 4/6 = 2/3。负负得正，结果为正数。"
+    },
+    {
+      "id": "g07-08",
+      "grade": 7,
+      "semester": 1,
+      "kp": "algebraic-expression",
+      "type": "single",
+      "level": "medium",
+      "stem": "当 x = -2 时，代数式 x² - 3x + 1 的值是（　）",
+      "options": [
+        { "key": "A", "text": "11" },
+        { "key": "B", "text": "3", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "-9", "misconception": "SIGN_ERROR" },
+        { "key": "D", "text": "9", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "A",
+      "explain": "(-2)² = 4，-3 × (-2) = 6，所以原式 = 4 + 6 + 1 = 11。注意负数的偶次方为正，代入负数要加括号。"
+    },
+    {
+      "id": "g07-09",
+      "grade": 7,
+      "semester": 2,
+      "kp": "line-angle",
+      "type": "single",
+      "level": "medium",
+      "stem": "直线 a ∥ b，直线 c 与 a、b 分别相交，∠1 与 ∠2 是同旁内角。若 ∠1 = 70°，则 ∠2 = （　）",
+      "options": [
+        { "key": "A", "text": "70°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "B", "text": "110°" },
+        { "key": "C", "text": "20°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "D", "text": "130°", "misconception": "OTHER" }
+      ],
+      "answer": "B",
+      "explain": "两直线平行，同旁内角互补，所以 ∠2 = 180° - 70° = 110°。70° 只有在同位角或内错角时才对。"
+    },
+    {
+      "id": "g07-10",
+      "grade": 7,
+      "semester": 1,
+      "kp": "linear-equation",
+      "type": "single",
+      "level": "medium",
+      "stem": "某商品按标价的八折出售，售价为 96 元，则它的标价是（　）",
+      "options": [
+        { "key": "A", "text": "76.8 元", "misconception": "OPERATION_CONFUSION" },
+        { "key": "B", "text": "120 元" },
+        { "key": "C", "text": "116 元", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "150 元", "misconception": "OTHER" }
+      ],
+      "answer": "B",
+      "explain": "设标价为 x 元，八折即 0.8x = 96，解得 x = 96 ÷ 0.8 = 120（元）。96 × 0.8 是把折扣方向算反了。"
+    },
+    {
+      "id": "g07-11",
+      "grade": 7,
+      "semester": 1,
+      "kp": "linear-equation",
+      "type": "fill",
+      "level": "hard",
+      "stem": "若关于 x 的方程 3x + m = 2x - 1 的解是 x = 2，则 m = ____",
+      "answer": "-3",
+      "explain": "把 x = 2 代入得 6 + m = 3，所以 m = -3。也可先整理得 x = -1 - m，再由 -1 - m = 2 得 m = -3。"
+    },
+    {
+      "id": "g07-12",
+      "grade": 7,
+      "semester": 1,
+      "kp": "rational-number",
+      "type": "fill",
+      "level": "hard",
+      "stem": "计算：(-2)² × (-3) - (-4) ÷ 2 = ____",
+      "answer": "-10",
+      "explain": "先算乘方：(-2)² = 4；再算乘除：4 × (-3) = -12，(-4) ÷ 2 = -2；最后 -12 - (-2) = -12 + 2 = -10。"
+    },
+    {
+      "id": "g07-13",
+      "grade": 7,
+      "semester": 1,
+      "kp": "algebraic-expression",
+      "type": "single",
+      "level": "hard",
+      "stem": "若 |a - 2| + (b + 3)² = 0，则 a + b = （　）",
+      "options": [
+        { "key": "A", "text": "-1" },
+        { "key": "B", "text": "5", "misconception": "SIGN_ERROR" },
+        { "key": "C", "text": "1", "misconception": "SIGN_ERROR" },
+        { "key": "D", "text": "-5", "misconception": "SIGN_ERROR" }
+      ],
+      "answer": "A",
+      "explain": "绝对值与平方都非负，和为 0 时每一项都为 0，故 a - 2 = 0 得 a = 2，b + 3 = 0 得 b = -3，所以 a + b = -1。"
+    },
+    {
+      "id": "g07-14",
+      "grade": 7,
+      "semester": 2,
+      "kp": "line-angle",
+      "type": "single",
+      "level": "hard",
+      "stem": "如图，AB ∥ CD，点 E 在 AB 与 CD 之间，连接 AE、CE。若 ∠BAE = 35°，∠DCE = 45°，则 ∠AEC = （　）",
+      "options": [
+        { "key": "A", "text": "80°" },
+        { "key": "B", "text": "10°", "misconception": "GEOMETRY_MISREAD" },
+        { "key": "C", "text": "100°", "misconception": "OTHER" },
+        { "key": "D", "text": "45°", "misconception": "GEOMETRY_MISREAD" }
+      ],
+      "answer": "A",
+      "explain": "过 E 作 EF ∥ AB，则 EF ∥ CD。由两直线平行内错角相等，∠AEF = ∠BAE = 35°，∠CEF = ∠DCE = 45°，所以 ∠AEC = 35° + 45° = 80°。"
+    },
+    {
+      "id": "g07-15",
+      "grade": 7,
+      "semester": 1,
+      "kp": "algebraic-expression",
+      "type": "fill",
+      "level": "hard",
+      "stem": "已知 x - 2y = 3，则 5 - 2x + 4y = ____",
+      "answer": "-1",
+      "explain": "整体代入：5 - 2x + 4y = 5 - 2(x - 2y) = 5 - 2 × 3 = -1。"
+    }
+  ]
+}

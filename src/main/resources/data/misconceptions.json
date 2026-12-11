@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "code": "ARITHMETIC_SLIP",
+      "label": "计算失误",
+      "description": "思路正确，但口算、进位退位或笔算过程中出现数字错误。属于熟练度问题，建议限时口算训练并养成验算习惯。"
+    },
+    {
+      "code": "OPERATION_CONFUSION",
+      "label": "运算混淆",
+      "description": "把运算符号或运算法则用错，例如把加法当作减法、混淆乘除关系。建议回到运算意义（几个几、平均分）重新建立联系。"
+    },
+    {
+      "code": "COUNT_ERROR",
+      "label": "计数出错",
+      "description": "数数、数位或计数顺序出错，常见于低年级。建议借助小棒、计数器等直观模型重数一遍。"
+    },
+    {
+      "code": "SIGN_ERROR",
+      "label": "符号错误",
+      "description": "正负号、不等号方向或去括号时的符号处理出错。建议每步单独处理符号，并用代入特殊值验证。"
+    },
+    {
+      "code": "GEOMETRY_MISREAD",
+      "label": "图形条件误读",
+      "description": "看错图形中的已知条件（边长、角度、垂直或平行关系）。建议先把条件逐条标在图上，再列式。"
+    },
+    {
+      "code": "FORMULA_MISUSE",
+      "label": "公式误用",
+      "description": "记错公式本身，或在不满足条件的场景套用公式。建议推导一遍公式来源，并整理适用条件清单。"
+    },
+    {
+      "code": "UNIT_ERROR",
+      "label": "单位错误",
+      "description": "漏写单位、单位不统一或换算倍率出错。建议读题时先圈出单位，统一单位后再计算。"
+    },
+    {
+      "code": "DOMAIN_OVERLOOK",
+      "label": "范围遗漏",
+      "description": "忽略定义域、取值范围或实际情况的限制（如人数必须为正整数）。建议写出所有约束后再求解。"
+    },
+    {
+      "code": "ORDER_ERROR",
+      "label": "运算顺序错误",
+      "description": "没有按先乘除后加减、先括号内后括号外计算。建议先标出运算顺序再动笔。"
+    },
+    {
+      "code": "NO_SIMPLIFY",
+      "label": "未化简",
+      "description": "结果正确但没有约分或化简到最简形式。建议养成最后一步检查最简的习惯。"
+    },
+    {
+      "code": "OTHER",
+      "label": "其他失误",
+      "description": "读题、抄写或注意力导致的非知识性失误。建议放慢读题速度，圈画关键信息后再作答。"
+    }
+  ]
+}

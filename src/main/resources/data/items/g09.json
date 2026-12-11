@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "grade": 9,
+  "items": [
+    {
+      "id": "g09-01",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-equation",
+      "type": "fill",
+      "level": "easy",
+      "stem": "方程 x² = 16 的正数解是 ____",
+      "answer": "4",
+      "explain": "由 x² = 16 得 x = ±4，其中正数解为 4。开平方时不要漏掉负根，但题目只要正数解。"
+    },
+    {
+      "id": "g09-02",
+      "grade": 9,
+      "semester": 1,
+      "kp": "probability-basic",
+      "type": "single",
+      "level": "easy",
+      "stem": "掷一枚质地均匀的骰子，朝上的点数是偶数的概率是（　）",
+      "options": [
+        { "key": "A", "text": "1/6", "misconception": "COUNT_ERROR" },
+        { "key": "B", "text": "1/3", "misconception": "COUNT_ERROR" },
+        { "key": "C", "text": "1/2" },
+        { "key": "D", "text": "2/3", "misconception": "OTHER" }
+      ],
+      "answer": "C",
+      "explain": "偶数点有 2、4、6 共 3 种，所有等可能结果有 6 种，概率为 3/6 = 1/2。"
+    },
+    {
+      "id": "g09-03",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-function",
+      "type": "single",
+      "level": "easy",
+      "stem": "抛物线 y = x² - 4x + 3 的对称轴是（　）",
+      "options": [
+        { "key": "A", "text": "直线 x = -2", "misconception": "SIGN_ERROR" },
+        { "key": "B", "text": "直线 x = 2" },
+        { "key": "C", "text": "直线 x = 4", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "直线 x = -4", "misconception": "SIGN_ERROR" }
+      ],
+      "answer": "B",
+      "explain": "对称轴为直线 x = -b/(2a) = -(-4)/(2 × 1) = 2。也可配方：y = (x - 2)² - 1。"
+    },
+    {
+      "id": "g09-04",
+      "grade": 9,
+      "semester": 1,
+      "kp": "circle-theorem",
+      "type": "single",
+      "level": "easy",
+      "stem": "在 ⊙O 中，弧 AB 所对的圆心角 ∠AOB = 80°，则弧 AB 所对的圆周角 ∠ACB = （　）",
+      "options": [
+        { "key": "A", "text": "160°", "misconception": "FORMULA_MISUSE" },
+        { "key": "B", "text": "80°", "misconception": "FORMULA_MISUSE" },
+        { "key": "C", "text": "40°" },
+        { "key": "D", "text": "20°", "misconception": "OTHER" }
+      ],
+      "answer": "C",
+      "explain": "同弧所对的圆周角等于圆心角的一半，所以 ∠ACB = 80° ÷ 2 = 40°。"
+    },
+    {
+      "id": "g09-05",
+      "grade": 9,
+      "semester": 2,
+      "kp": "similarity",
+      "type": "fill",
+      "level": "easy",
+      "stem": "若 △ABC ∽ △DEF，∠A = 50°，则 ∠D 的度数为 ____",
+      "answer": "50",
+      "explain": "相似三角形的对应角相等。∠D 与 ∠A 是对应角，所以 ∠D = ∠A = 50°。"
+    },
+    {
+      "id": "g09-06",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-equation",
+      "type": "fill",
+      "level": "medium",
+      "stem": "方程 x² - 5x + 6 = 0 的较小的根是 ____",
+      "answer": "2",
+      "explain": "因式分解得 (x - 2)(x - 3) = 0，两根为 2 和 3，较小的是 2。"
+    },
+    {
+      "id": "g09-07",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-function",
+      "type": "single",
+      "level": "medium",
+      "stem": "二次函数 y = -x² + 4x - 3 的最大值是（　）",
+      "options": [
+        { "key": "A", "text": "1" },
+        { "key": "B", "text": "3", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "C", "text": "4", "misconception": "FORMULA_MISUSE" },
+        { "key": "D", "text": "-3", "misconception": "OTHER" }
+      ],
+      "answer": "A",
+      "explain": "配方得 y = -(x - 2)² + 1。因为 -(x - 2)² ≤ 0，所以当 x = 2 时 y 取最大值 1。"
+    },
+    {
+      "id": "g09-08",
+      "grade": 9,
+      "semester": 1,
+      "kp": "circle-theorem",
+      "type": "fill",
+      "level": "medium",
+      "stem": "⊙O 的半径为 3，点 P 在圆外且 OP = 4，PA 切 ⊙O 于点 A，则 PA = ____",
+      "answer": "√7",
+      "explain": "切线垂直于过切点的半径，所以 ∠OAP = 90°，由勾股定理得 PA = √(OP² - OA²) = √(16 - 9) = √7。"
+    },
+    {
+      "id": "g09-09",
+      "grade": 9,
+      "semester": 2,
+      "kp": "similarity",
+      "type": "single",
+      "level": "medium",
+      "stem": "同一时刻，身高 1.6 m 的小明影长为 2 m，旁边旗杆的影长为 10 m，则旗杆的高度为（　）",
+      "options": [
+        { "key": "A", "text": "8 m" },
+        { "key": "B", "text": "12.5 m", "misconception": "OPERATION_CONFUSION" },
+        { "key": "C", "text": "10 m", "misconception": "OTHER" },
+        { "key": "D", "text": "6.25 m", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "A",
+      "explain": "同一时刻物高与影长成比例：1.6 : 2 = h : 10，所以 h = 10 × 0.8 = 8（m）。"
+    },
+    {
+      "id": "g09-10",
+      "grade": 9,
+      "semester": 1,
+      "kp": "probability-basic",
+      "type": "fill",
+      "level": "medium",
+      "stem": "同时掷两枚质地均匀的硬币，两枚都正面朝上的概率是 ____",
+      "answer": "1/4",
+      "explain": "共有（正，正）、（正，反）、（反，正）、（反，反）4 种等可能结果，两枚都正面朝上的只有 1 种，概率为 1/4。"
+    },
+    {
+      "id": "g09-11",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-equation",
+      "type": "fill",
+      "level": "hard",
+      "stem": "若关于 x 的方程 x² - 2x + m = 0 有两个相等的实数根，则 m = ____",
+      "answer": "1",
+      "explain": "有两个相等实数根即判别式 Δ = 0：(-2)² - 4 × 1 × m = 4 - 4m = 0，解得 m = 1。"
+    },
+    {
+      "id": "g09-12",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-function",
+      "type": "single",
+      "level": "hard",
+      "stem": "当 0 ≤ x ≤ 3 时，二次函数 y = x² - 4x + 5 的最小值是（　）",
+      "options": [
+        { "key": "A", "text": "1" },
+        { "key": "B", "text": "2", "misconception": "OTHER" },
+        { "key": "C", "text": "5", "misconception": "OTHER" },
+        { "key": "D", "text": "4", "misconception": "FORMULA_MISUSE" }
+      ],
+      "answer": "A",
+      "explain": "配方得 y = (x - 2)² + 1，顶点 x = 2 在 0 ≤ x ≤ 3 内，故最小值是 1。只代端点会得 x = 3 时 2、x = 0 时 5，都不是最小值。"
+    },
+    {
+      "id": "g09-13",
+      "grade": 9,
+      "semester": 1,
+      "kp": "circle-theorem",
+      "type": "fill",
+      "level": "hard",
+      "stem": "⊙O 的半径为 2，弦 AB = 2√3，则 ∠AOB 的度数为 ____",
+      "answer": "120",
+      "explain": "作 OC ⊥ AB 于 C，由垂径定理 AC = √3，OC = √(2² - 3) = 1。因为 OC = OA ÷ 2，所以 ∠OAC = 30°，∠AOC = 60°，故 ∠AOB = 120°。"
+    },
+    {
+      "id": "g09-14",
+      "grade": 9,
+      "semester": 2,
+      "kp": "similarity",
+      "type": "single",
+      "level": "hard",
+      "stem": "两个相似三角形的面积比为 4 : 9，则它们的对应边之比为（　）",
+      "options": [
+        { "key": "A", "text": "2 : 3" },
+        { "key": "B", "text": "4 : 9", "misconception": "FORMULA_MISUSE" },
+        { "key": "C", "text": "16 : 81", "misconception": "FORMULA_MISUSE" },
+        { "key": "D", "text": "3 : 2", "misconception": "ORDER_ERROR" }
+      ],
+      "answer": "A",
+      "explain": "相似三角形面积比等于对应边之比的平方。由边长比的平方为 4 : 9 得边长比为 2 : 3。"
+    },
+    {
+      "id": "g09-15",
+      "grade": 9,
+      "semester": 1,
+      "kp": "quadratic-equation",
+      "type": "fill",
+      "level": "hard",
+      "stem": "设 x₁、x₂ 是方程 x² - 6x + 4 = 0 的两个根，则 x₁ + x₂ - x₁x₂ = ____",
+      "answer": "2",
+      "explain": "由根与系数的关系，x₁ + x₂ = 6，x₁x₂ = 4，所以原式 = 6 - 4 = 2。"
+    }
+  ]
+}

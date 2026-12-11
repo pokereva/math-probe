@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "grade": 5,
+  "items": [
+    {
+      "id": "g05-01",
+      "grade": 5,
+      "semester": 1,
+      "kp": "decimal-operation",
+      "type": "fill",
+      "level": "easy",
+      "stem": "计算：2.5 × 4 = ____。",
+      "answer": "10",
+      "explain": "25 × 4 = 100，因数中一共有一位小数，积就有一位小数，得 10.0，即 10。"
+    },
+    {
+      "id": "g05-02",
+      "grade": 5,
+      "semester": 1,
+      "kp": "decimal-operation",
+      "type": "single",
+      "level": "easy",
+      "stem": "计算 0.6 × 0.8，积是多少？",
+      "options": [
+        { "key": "A", "text": "0.48" },
+        { "key": "B", "text": "4.8", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "0.048", "misconception": "UNIT_ERROR" },
+        { "key": "D", "text": "48", "misconception": "UNIT_ERROR" }
+      ],
+      "answer": "A",
+      "explain": "先算 6 × 8 = 48，两个因数一共有两位小数，积也有两位小数，所以是 0.48。"
+    },
+    {
+      "id": "g05-03",
+      "grade": 5,
+      "semester": 1,
+      "kp": "decimal-operation",
+      "type": "fill",
+      "level": "medium",
+      "stem": "计算：7.2 ÷ 0.9 = ____。",
+      "answer": "8",
+      "explain": "被除数和除数同时乘 10，变成 72 ÷ 9 = 8。"
+    },
+    {
+      "id": "g05-04",
+      "grade": 5,
+      "semester": 1,
+      "kp": "decimal-operation",
+      "type": "single",
+      "level": "medium",
+      "stem": "甲数的小数点向左移动两位后是 0.045，甲数是多少？",
+      "options": [
+        { "key": "A", "text": "0.45", "misconception": "UNIT_ERROR" },
+        { "key": "B", "text": "45", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "4.5" },
+        { "key": "D", "text": "450", "misconception": "UNIT_ERROR" }
+      ],
+      "answer": "C",
+      "explain": "小数点向左移动两位相当于除以 100，反过来把 0.045 的小数点向右移动两位，得到 4.5。"
+    },
+    {
+      "id": "g05-05",
+      "grade": 5,
+      "semester": 1,
+      "kp": "decimal-operation",
+      "type": "single",
+      "level": "hard",
+      "stem": "计算 0.25 × 3.7 × 4 的结果是多少？",
+      "options": [
+        { "key": "A", "text": "0.37", "misconception": "UNIT_ERROR" },
+        { "key": "B", "text": "37", "misconception": "UNIT_ERROR" },
+        { "key": "C", "text": "9.25", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "3.7" }
+      ],
+      "answer": "D",
+      "explain": "先算 0.25 × 4 = 1，再算 1 × 3.7 = 3.7，这样计算最简便。"
+    },
+    {
+      "id": "g05-06",
+      "grade": 5,
+      "semester": 1,
+      "kp": "area-perimeter",
+      "type": "fill",
+      "level": "easy",
+      "stem": "一个平行四边形的底是 6 厘米，高是 4 厘米，面积是 ____ 平方厘米。",
+      "answer": "24",
+      "explain": "平行四边形面积 = 底 × 高 = 6 × 4 = 24（平方厘米）。"
+    },
+    {
+      "id": "g05-07",
+      "grade": 5,
+      "semester": 1,
+      "kp": "area-perimeter",
+      "type": "single",
+      "level": "medium",
+      "stem": "一个梯形的上底是 3 厘米，下底是 5 厘米，高是 4 厘米，面积是多少平方厘米？",
+      "options": [
+        { "key": "A", "text": "16" },
+        { "key": "B", "text": "32", "misconception": "FORMULA_MISUSE" },
+        { "key": "C", "text": "8", "misconception": "OPERATION_CONFUSION" },
+        { "key": "D", "text": "60", "misconception": "FORMULA_MISUSE" }
+      ],
+      "answer": "A",
+      "explain": "梯形面积 = (上底 + 下底) × 高 ÷ 2 = (3 + 5) × 4 ÷ 2 = 16（平方厘米）。"
+    },
+    {
+      "id": "g05-08",
+      "grade": 5,
+      "semester": 1,
+      "kp": "area-perimeter",
+      "type": "fill",
+      "level": "medium",
+      "stem": "一个三角形的底是 8 分米，高是 5 分米，面积是 ____ 平方分米。",
+      "answer": "20",
+      "explain": "三角形面积 = 底 × 高 ÷ 2 = 8 × 5 ÷ 2 = 20（平方分米）。"
+    },
+    {
+      "id": "g05-09",
+      "grade": 5,
+      "semester": 1,
+      "kp": "area-perimeter",
+      "type": "single",
+      "level": "hard",
+      "stem": "一个平行四边形和一个三角形等底等高，平行四边形的面积是 36 平方厘米，三角形的面积是多少平方厘米？",
+      "options": [
+        { "key": "A", "text": "72", "misconception": "FORMULA_MISUSE" },
+        { "key": "B", "text": "36", "misconception": "FORMULA_MISUSE" },
+        { "key": "C", "text": "9", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "D", "text": "18" }
+      ],
+      "answer": "D",
+      "explain": "等底等高时，三角形的面积是平行四边形面积的一半，36 ÷ 2 = 18（平方厘米）。"
+    },
+    {
+      "id": "g05-10",
+      "grade": 5,
+      "semester": 1,
+      "kp": "area-perimeter",
+      "type": "fill",
+      "level": "hard",
+      "stem": "一块平行四边形试验田，底是 200 米，高是 150 米，这块田的面积是 ____ 公顷。",
+      "answer": "3",
+      "explain": "面积 = 200 × 150 = 30000（平方米），1 公顷 = 10000 平方米，30000 ÷ 10000 = 3（公顷）。"
+    },
+    {
+      "id": "g05-11",
+      "grade": 5,
+      "semester": 2,
+      "kp": "factor-multiple",
+      "type": "single",
+      "level": "easy",
+      "stem": "下面各数中，是 3 的倍数的是哪一个？",
+      "options": [
+        { "key": "A", "text": "121", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "B", "text": "124", "misconception": "ARITHMETIC_SLIP" },
+        { "key": "C", "text": "123" },
+        { "key": "D", "text": "125", "misconception": "ARITHMETIC_SLIP" }
+      ],
+      "answer": "C",
+      "explain": "3 的倍数各位上数字的和也要是 3 的倍数。123 的各位和是 1 + 2 + 3 = 6，所以 123 是 3 的倍数。"
+    },
+    {
+      "id": "g05-12",
+      "grade": 5,
+      "semester": 2,
+      "kp": "factor-multiple",
+      "type": "single",
+      "level": "easy",
+      "stem": "同时是 2 和 5 的倍数的最小两位数是多少？",
+      "options": [
+        { "key": "A", "text": "20", "misconception": "DOMAIN_OVERLOOK" },
+        { "key": "B", "text": "10" },
+        { "key": "C", "text": "15", "misconception": "OPERATION_CONFUSION" },
+        { "key": "D", "text": "50", "misconception": "DOMAIN_OVERLOOK" }
+      ],
+      "answer": "B",
+      "explain": "同时是 2 和 5 的倍数，个位一定是 0；满足条件的最小两位数是 10。"
+    },
+    {
+      "id": "g05-13",
+      "grade": 5,
+      "semester": 2,
+      "kp": "factor-multiple",
+      "type": "fill",
+      "level": "medium",
+      "stem": "12 和 18 的最大公因数是 ____。",
+      "answer": "6",
+      "explain": "12 的因数有 1、2、3、4、6、12，18 的因数有 1、2、3、6、9、18，公因数中最大的是 6。"
+    },
+    {
+      "id": "g05-14",
+      "grade": 5,
+      "semester": 2,
+      "kp": "factor-multiple",
+      "type": "fill",
+      "level": "hard",
+      "stem": "两个数的最大公因数是 6，最小公倍数是 36，其中一个数是 12，另一个数是 ____。",
+      "answer": "18",
+      "explain": "两个数的乘积等于它们的最大公因数与最小公倍数的乘积：6 × 36 = 216，216 ÷ 12 = 18。"
+    },
+    {
+      "id": "g05-15",
+      "grade": 5,
+      "semester": 2,
+      "kp": "factor-multiple",
+      "type": "single",
+      "level": "hard",
+      "stem": "把 36 个苹果和 24 个梨平均分给一些小朋友，正好全部分完。小朋友最多有多少人？",
+      "options": [
+        { "key": "A", "text": "6", "misconception": "OTHER" },
+        { "key": "B", "text": "12" },
+        { "key": "C", "text": "18", "misconception": "OTHER" },
+        { "key": "D", "text": "24", "misconception": "OTHER" }
+      ],
+      "answer": "B",
+      "explain": "人数必须同时是 36 和 24 的因数，最多的人数就是 36 和 24 的最大公因数，即 12 人。"
+    }
+  ]
+}
