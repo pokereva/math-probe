@@ -3,6 +3,9 @@
 > 不是「会不会」的粗判，而是把一个人的数学水平定位到 **一年级到高三之间的某个学期**。
 > 每一题都由上一步的表现动态选出来：答得稳就上探，卡住了就回落，最终给出连续年级坐标、置信区间、同龄百分位与薄弱知识点清单。
 
+**在线演示**：<https://math-probe.onrender.com>（Render 免费实例，闲置 15 分钟休眠，冷启动约 30–60 秒）
+**仓库**：<https://github.com/pokereva/math-probe>（`mvn -B package` 单 jar 或 `docker build` 均可运行，部署见第六节）
+
 ![首页](docs/screens/01-home-desktop.png)
 
 ---
