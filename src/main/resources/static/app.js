@@ -1106,8 +1106,16 @@
       });
     }
 
+    function clearAiStatus() {
+      var status = host.querySelector('.ai-status');
+      if (status) {
+        status.remove();
+      }
+    }
+
     function settleAi(message) {
       closeAiSource();
+      clearAiStatus();
       if (stream) {
         stream.classList.remove('caret');
         stream.innerHTML = state.aiRaw ? markdownToHtml(state.aiRaw) : '';
@@ -1135,6 +1143,9 @@
       });
       var data = dataLines.join('\n');
       if (name === 'delta') {
+        if (!state.aiRaw) {
+          clearAiStatus();
+        }
         state.aiRaw += data;
         scheduleRender();
       } else if (name === 'done') {
