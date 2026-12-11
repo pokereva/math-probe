@@ -37,7 +37,7 @@
     timerId: null,
     busy: false,
     result: null,
-    aiEventSource: null,
+    aiAbort: null,
     aiRaw: '',
     aiRendering: false,
     reviewOpen: false
@@ -1006,10 +1006,7 @@
     var host = $('#ai-output');
     var button = $('#ai-btn');
     host.innerHTML = '';
-    if (state.aiEventSource) {
-      state.aiEventSource.close();
-      state.aiEventSource = null;
-    }
+    closeAiSource();
     var intro = document.createElement('div');
     intro.innerHTML = ruleBasedDiagnosis(result);
     host.appendChild(intro);
@@ -1079,7 +1076,7 @@
   }
 
   function generateAiReport() {
-    if (!state.result || state.aiEventSource) {
+    if (!state.result || state.aiAbort) {
       return;
     }
     var host = $('#ai-output');
@@ -1087,62 +1084,107 @@
     var focus = ($('#ai-focus').value || '').trim();
     host.innerHTML = '<p class="ai-status">正在生成，请稍候…</p><div id="ai-stream" class="caret"></div>';
     var stream = host.querySelector('#ai-stream');
+    var scheduled = false;
     state.aiRaw = '';
     button.disabled = true;
     button.textContent = '生成中…';
+    var controller = new AbortController();
+    state.aiAbort = controller;
     var url = '/api/assessments/' + state.result.sessionId + '/report/ai' + (focus ? '?focus=' + encodeURIComponent(focus) : '');
-    var source = new EventSource(url);
-    state.aiEventSource = source;
-    var scheduled = false;
 
-    source.addEventListener('delta', function (event) {
-      state.aiRaw += event.data;
-      if (!scheduled) {
-        scheduled = true;
-        window.requestAnimationFrame(function () {
-          scheduled = false;
-          if (stream) {
-            stream.innerHTML = markdownToHtml(state.aiRaw);
-            host.scrollTop = host.scrollHeight;
-          }
-        });
+    function scheduleRender() {
+      if (scheduled) {
+        return;
       }
-    });
+      scheduled = true;
+      window.requestAnimationFrame(function () {
+        scheduled = false;
+        if (stream) {
+          stream.innerHTML = markdownToHtml(state.aiRaw);
+          host.scrollTop = host.scrollHeight;
+        }
+      });
+    }
 
-    source.addEventListener('done', function () {
+    function settleAi(message) {
       closeAiSource();
       if (stream) {
         stream.classList.remove('caret');
-        stream.innerHTML = markdownToHtml(state.aiRaw);
+        stream.innerHTML = state.aiRaw ? markdownToHtml(state.aiRaw) : '';
       }
-      resetAiButton();
-    });
-
-    source.addEventListener('error', function (event) {
-      var payload = null;
-      try { payload = JSON.parse(event.data); } catch (ignore) { payload = null; }
-      var message = payload && payload.message ? payload.message : 'AI 服务暂不可用';
-      closeAiSource();
-      if (stream && state.aiRaw) {
-        stream.classList.remove('caret');
-        stream.innerHTML = markdownToHtml(state.aiRaw);
-        host.insertAdjacentHTML('beforeend', '<p class="ai-status">' + escapeHtml(message) + '</p>');
-      } else {
-        host.innerHTML = '<p class="ai-status">' + escapeHtml(message) + '，已为你保留规则化诊断。</p>' +
-          '<div>' + ruleBasedDiagnosis(state.result) + '</div>';
+      if (message) {
+        if (state.aiRaw) {
+          host.insertAdjacentHTML('beforeend', '<p class="ai-status">' + escapeHtml(message) + '</p>');
+        } else {
+          host.innerHTML = '<p class="ai-status">' + escapeHtml(message) + '，已为你保留规则化诊断。</p>' +
+            '<div>' + ruleBasedDiagnosis(state.result) + '</div>';
+        }
       }
-      resetAiButton();
-    });
-
-    if (source.readyState === EventSource.CLOSED) {
       resetAiButton();
     }
+
+    function handleFrame(block) {
+      var name = 'message';
+      var dataLines = [];
+      block.split('\n').forEach(function (line) {
+        if (line.indexOf('event:') === 0) {
+          name = line.slice(6).trim();
+        } else if (line.indexOf('data:') === 0) {
+          dataLines.push(line.slice(5).trim());
+        }
+      });
+      var data = dataLines.join('\n');
+      if (name === 'delta') {
+        state.aiRaw += data;
+        scheduleRender();
+      } else if (name === 'done') {
+        settleAi('');
+      } else if (name === 'error') {
+        var payload = null;
+        try { payload = JSON.parse(data); } catch (ignore) { payload = null; }
+        settleAi(payload && payload.message ? payload.message : 'AI 服务暂不可用');
+      }
+    }
+
+    // 不用 EventSource：浏览器 EventSource 不允许自定义请求头，SSE 请求会以匿名身份到达后端，
+    // 与建立会话时的 X-Client-Id 不一致而被判定为非本人会话。fetch 读流可以同时带上请求头。
+    fetch(url, {
+      headers: { 'X-Client-Id': state.clientId || '', Accept: 'text/event-stream' },
+      signal: controller.signal
+    }).then(function (response) {
+      if (!response.ok || !response.body) {
+        throw new Error('HTTP ' + response.status);
+      }
+      var reader = response.body.getReader();
+      var decoder = new TextDecoder('utf-8');
+      var buffer = '';
+      function pump() {
+        return reader.read().then(function (chunk) {
+          if (chunk.done) {
+            return;
+          }
+          buffer += decoder.decode(chunk.value, { stream: true });
+          var index;
+          while ((index = buffer.indexOf('\n\n')) >= 0) {
+            handleFrame(buffer.slice(0, index));
+            buffer = buffer.slice(index + 2);
+          }
+          return pump();
+        });
+      }
+      return pump();
+    }).catch(function (error) {
+      if (controller.signal.aborted) {
+        return;
+      }
+      settleAi('AI 服务暂不可用');
+    });
   }
 
   function closeAiSource() {
-    if (state.aiEventSource) {
-      state.aiEventSource.close();
-      state.aiEventSource = null;
+    if (state.aiAbort) {
+      state.aiAbort.abort();
+      state.aiAbort = null;
     }
   }
 

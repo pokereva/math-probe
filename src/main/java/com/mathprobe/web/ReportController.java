@@ -18,8 +18,9 @@ import org.springframework.web.servlet.mvc.method.annotation.SseEmitter;
 /**
  * 报告接口：结构化报告（一次性 JSON）与 AI 流式诊断（SSE）。
  *
- * <p>SSE 走 GET：浏览器 EventSource 不支持自定义请求头，因此身份依赖 ClientIdentity 下发的 Cookie，
- * 与普通请求同源，不存在越权读取他人报告的问题。</p>
+ * <p>SSE 走 GET：前端用 fetch 读取事件流并携带 X-Client-Id 请求头（浏览器原生 EventSource
+ * 不允许自定义请求头，会导致身份缺失）。身份与普通接口保持一致，会话归属校验照常生效，
+ * 不存在越权读取他人报告的问题。</p>
  *
  * @author mathprobe
  */
