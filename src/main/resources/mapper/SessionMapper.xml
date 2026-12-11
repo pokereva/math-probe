@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mathprobe.mapper.SessionMapper">
+
+    <resultMap id="sessionMap" type="com.mathprobe.domain.model.AssessmentSession">
+        <id property="id" column="id"/>
+        <result property="clientId" column="client_id"/>
+        <result property="nickname" column="nickname"/>
+        <result property="mode" column="mode"/>
+        <result property="startGrade" column="start_grade"/>
+        <result property="status" column="status"/>
+        <result property="theta" column="theta"/>
+        <result property="se" column="se"/>
+        <result property="gradeEstimate" column="grade_estimate"/>
+        <result property="itemCount" column="item_count"/>
+        <result property="correctCount" column="correct_count"/>
+        <result property="targetItems" column="target_items"/>
+        <result property="currentItemKey" column="current_item_key"/>
+        <result property="startedAt" column="started_at"/>
+        <result property="finishedAt" column="finished_at"/>
+        <result property="durationMs" column="duration_ms"/>
+    </resultMap>
+
+    <sql id="sessionColumns">
+        id, client_id, nickname, mode, start_grade, status, theta, se, grade_estimate, item_count,
+        correct_count, target_items, current_item_key, started_at, finished_at, duration_ms
+    </sql>
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        INSERT INTO assessment_session (client_id, nickname, mode, start_grade, status, theta, se,
+                                        grade_estimate, item_count, correct_count, target_items,
+                                        current_item_key, started_at)
+        VALUES (#{clientId}, #{nickname}, #{mode}, #{startGrade}, #{status}, #{theta}, #{se},
+                #{gradeEstimate}, #{itemCount}, #{correctCount}, #{targetItems}, #{currentItemKey},
+                #{startedAt})
+    </insert>
+
+    <select id="findById" resultMap="sessionMap">
+        SELECT
+        <include refid="sessionColumns"/>
+        FROM assessment_session WHERE id = #{id}
+    </select>
+
+    <update id="updateProgress">
+        UPDATE assessment_session
+        SET theta = #{theta},
+            se = #{se},
+            grade_estimate = #{gradeEstimate},
+            item_count = #{itemCount},
+            correct_count = #{correctCount},
+            current_item_key = #{currentItemKey}
+        WHERE id = #{id}
+    </update>
+
+    <update id="finish">
+        UPDATE assessment_session
+        SET status = #{status},
+            finished_at = #{finishedAt},
+            duration_ms = #{durationMs},
+            current_item_key = NULL
+        WHERE id = #{id}
+    </update>
+
+    <select id="listByClient" resultMap="sessionMap">
+        SELECT
+        <include refid="sessionColumns"/>
+        FROM assessment_session
+        WHERE client_id = #{clientId}
+        ORDER BY id DESC
+        LIMIT #{limit} OFFSET #{offset}
+    </select>
+
+    <select id="countByClient" resultType="int">
+        SELECT COUNT(1) FROM assessment_session WHERE client_id = #{clientId}
+    </select>
+
+</mapper>

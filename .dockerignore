@@ -1,0 +1,12 @@
+target
+data
+.git
+.github
+node_modules
+docs
+tools
+*.log
+*.mv.db
+*.trace.db
+.idea
+.vscode

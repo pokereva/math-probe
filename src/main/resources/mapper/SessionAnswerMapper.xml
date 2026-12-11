@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mathprobe.mapper.SessionAnswerMapper">
+
+    <resultMap id="answerMap" type="com.mathprobe.domain.model.SessionAnswer">
+        <id property="id" column="id"/>
+        <result property="sessionId" column="session_id"/>
+        <result property="seq" column="seq"/>
+        <result property="itemKey" column="item_key"/>
+        <result property="itemGrade" column="item_grade"/>
+        <result property="itemKp" column="item_kp"/>
+        <result property="answerRaw" column="answer_raw"/>
+        <result property="correct" column="is_correct"/>
+        <result property="misconception" column="misconception"/>
+        <result property="elapsedMs" column="elapsed_ms"/>
+        <result property="thetaBefore" column="theta_before"/>
+        <result property="thetaAfter" column="theta_after"/>
+        <result property="createdAt" column="created_at"/>
+    </resultMap>
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        INSERT INTO session_answer (session_id, seq, item_key, item_grade, item_kp, answer_raw, is_correct,
+                                    misconception, elapsed_ms, theta_before, theta_after, created_at)
+        VALUES (#{sessionId}, #{seq}, #{itemKey}, #{itemGrade}, #{itemKp}, #{answerRaw}, #{correct},
+                #{misconception}, #{elapsedMs}, #{thetaBefore}, #{thetaAfter}, #{createdAt})
+    </insert>
+
+    <select id="findBySession" resultMap="answerMap">
+        SELECT id, session_id, seq, item_key, item_grade, item_kp, answer_raw, is_correct, misconception,
+               elapsed_ms, theta_before, theta_after, created_at
+        FROM session_answer
+        WHERE session_id = #{sessionId}
+        ORDER BY seq
+    </select>
+
+    <select id="countBySessionAndSeq" resultType="int">
+        SELECT COUNT(1) FROM session_answer WHERE session_id = #{sessionId} AND seq = #{seq}
+    </select>
+
+    <update id="updateThetaAfter">
+        UPDATE session_answer SET theta_after = #{thetaAfter} WHERE id = #{id}
+    </update>
+
+</mapper>

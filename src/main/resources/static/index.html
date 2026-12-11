@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151f">
+  <title>数学能力测评 · MathProbe</title>
+  <meta name="description" content="从一年级到高三的自适应数学能力测评：按真实水平动态选题，测完给出年级定位、薄弱知识点与学习建议。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310151f'/%3E%3Cpath d='M9 22 L13 10 L17 18 L20 12 L23 22' stroke='%235ce1c1' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <a class="brand" href="#" data-nav="home" aria-label="MathProbe 首页">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26"><rect width="32" height="32" rx="8" fill="currentColor" opacity=".12"/><path d="M8 22 L12.5 10 L16.5 18.5 L20 12 L24 22" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    <span class="brand-text"><strong>MathProbe</strong><small>自适应数学能力测评</small></span>
+  </a>
+  <nav class="topnav" aria-label="主导航">
+    <button class="nav-link" type="button" data-nav="home">首页</button>
+    <button class="nav-link" type="button" id="nav-history">最近测评</button>
+    <span class="engine-pill" id="engine-pill" title="题目难度由作答表现实时估计">
+      <span class="dot" aria-hidden="true"></span>自适应引擎 · 在线
+    </span>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ================= 首页 ================= -->
+  <section class="view" id="view-home" aria-labelledby="home-title">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ADAPTIVE TESTING · IRT · 一年级 → 高三</p>
+        <h1 id="home-title">你的数学水平，<br><em>究竟在哪一级？</em></h1>
+        <p class="lede">
+          12 年级、4 大领域、完整的教材知识图谱。每一道题都由你的上一道题决定——
+          答得越好，题目越有挑战；卡住了，系统会把台阶降低。测完得到连续的年级定位、置信区间与薄弱点清单。
+        </p>
+        <ul class="feature-grid">
+          <li><b>动态选题</b><span>基于项目反应理论（IRT）逐题估计能力值，题目难度贴着你的水平走。</span></li>
+          <li><b>实时反馈</b><span>每答一题，右侧能力仪表立刻更新，附错因诊断与解析。</span></li>
+          <li><b>连续定位</b><span>不是「会/不会」的粗判，而是能落在某个学期的精确坐标。</span></li>
+          <li><b>智能诊断</b><span>结合作答轨迹与知识点掌握度，生成可执行的学习建议。</span></li>
+        </ul>
+      </div>
+
+      <div class="start-card" aria-labelledby="start-heading">
+        <h2 id="start-heading">开始测评</h2>
+        <div class="field-block">
+          <span class="field-label">选择模式</span>
+          <div class="mode-cards" role="radiogroup" aria-label="测评模式" id="mode-cards">
+            <p class="muted small">正在加载题库…</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <label class="field">
+            <span class="field-label">起始年级</span>
+            <select id="start-grade" aria-describedby="grade-hint"></select>
+          </label>
+          <label class="field">
+            <span class="field-label">称呼（可选）</span>
+            <input id="nickname" type="text" maxlength="12" placeholder="同学" autocomplete="nickname">
+          </label>
+        </div>
+        <p class="hint" id="grade-hint">起始年级只决定「第一题从哪开始」，不会限制你的最终水平。</p>
+
+        <button class="btn btn-primary btn-start" id="start-btn" type="button" disabled>
+          <span>开始测评</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="meta-line">
+          <span id="bank-meta">题库准备中…</span>
+          <span aria-hidden="true">·</span>
+          <span>建议 10–20 分钟</span>
+          <span aria-hidden="true">·</span>
+          <span>可中途退出，进度自动保存</span>
+        </p>
+      </div>
+    </div>
+
+    <section class="panel history-panel" aria-labelledby="history-heading">
+      <div class="panel-head">
+        <h2 id="history-heading">最近测评</h2>
+        <button class="btn btn-ghost btn-sm" id="refresh-history" type="button">刷新</button>
+      </div>
+      <div id="history-list" class="history-list">
+        <p class="muted">还没有测评记录，完成第一次测评后这里会显示你的历史定位。</p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>MathProbe · 自适应数学能力测评系统 · 题目与知识图谱覆盖 1–12 年级</p>
+      <p class="muted small">判断依据：项目反应理论（Rasch/2PL 混合）· 贝叶斯能力估计 · 知识追踪</p>
+    </footer>
+  </section>
+
+  <!-- ================= 测评页 ================= -->
+  <section class="view test-view" id="view-test" hidden aria-labelledby="test-title">
+    <div class="test-head">
+      <div class="test-progress">
+        <div class="progress-meta">
+          <span id="test-title" class="progress-title">第 <b id="seq-now">1</b> / <span id="seq-total">12</span> 题</span>
+          <span class="timer" id="timer" aria-label="已用时间">00:00</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="测评进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+          <span class="progress-fill" id="progress-fill"></span>
+        </div>
+      </div>
+      <button class="btn btn-ghost btn-sm" id="quit-btn" type="button">退出测评</button>
+    </div>
+
+    <div class="test-layout">
+      <article class="question-card" id="question-card" aria-live="polite">
+        <div class="question-tags">
+          <span class="chip chip-kp" id="q-kp">知识点</span>
+          <span class="chip" id="q-grade">年级</span>
+          <span class="chip chip-level" id="q-level">难度</span>
+        </div>
+        <h2 class="question-stem" id="q-stem">正在加载题目…</h2>
+        <div class="answer-area" id="answer-area"></div>
+        <div class="feedback" id="feedback" hidden aria-live="assertive"></div>
+        <div class="question-actions">
+          <button class="btn btn-primary" id="next-btn" type="button" hidden>下一题
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="key-hint" id="key-hint">按 A–D 选择 · Enter 提交 / 下一题</span>
+        </div>
+      </article>
+
+      <aside class="live-panel" aria-label="实时能力">
+        <div class="gauge" id="gauge">
+          <span class="gauge-caption">当前估计</span>
+          <strong class="gauge-grade" id="live-grade">—</strong>
+          <span class="gauge-range" id="live-range">正在定位…</span>
+          <div class="gauge-scale" aria-hidden="true">
+            <span class="tick" style="left:0%">一年级</span>
+            <span class="tick" style="left:45.4%">六年级</span>
+            <span class="tick tick-end" style="left:100%">高三</span>
+            <span class="gauge-marker" id="gauge-marker"></span>
+          </div>
+        </div>
+        <dl class="stat-mini">
+          <div><dt>已答</dt><dd id="stat-answered">0</dd></div>
+          <div><dt>答对</dt><dd id="stat-correct">0</dd></div>
+          <div><dt>正确率</dt><dd id="stat-accuracy">—</dd></div>
+        </dl>
+        <div class="spark" aria-label="能力轨迹">
+          <span class="spark-label">能力轨迹</span>
+          <svg id="sparkline" viewBox="0 0 100 36" preserveAspectRatio="none" role="img" aria-label="每道题后的能力变化">
+            <path class="spark-bg" d="M0 18 H100"></path>
+            <polyline class="spark-line" id="spark-line" points=""></polyline>
+          </svg>
+        </div>
+        <p class="live-note">题目难度实时匹配你的能力，答对会更快进入更难的内容。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= 报告页 ================= -->
+  <section class="view report-view" id="view-report" hidden aria-labelledby="report-title">
+    <div class="report-head">
+      <div>
+        <p class="eyebrow">ASSESSMENT REPORT</p>
+        <h1 id="report-title"><span id="report-name">同学</span>，这是你的数学坐标</h1>
+        <p class="muted" id="report-meta">—</p>
+      </div>
+      <div class="report-actions">
+        <button class="btn btn-ghost btn-sm" id="report-retry" type="button">再测一次</button>
+        <button class="btn btn-ghost btn-sm" id="report-home" type="button">返回首页</button>
+      </div>
+    </div>
+
+    <div class="report-grid">
+      <section class="card ability-hero" aria-labelledby="ability-heading">
+        <h2 id="ability-heading" class="card-title">年级定位</h2>
+        <div class="ability-main">
+          <div class="ability-big">
+            <strong id="r-grade">—</strong>
+            <span class="ability-sub" id="r-grade-sub">—</span>
+          </div>
+          <div class="ability-facts">
+            <div><span>置信区间</span><b id="r-ci">—</b></div>
+            <div><span>同龄百分位</span><b id="r-percentile">—</b></div>
+            <div><span>正确率</span><b id="r-accuracy">—</b></div>
+            <div><span>用时 / 题量</span><b id="r-duration">—</b></div>
+          </div>
+        </div>
+        <div class="grade-ruler" id="grade-ruler" aria-hidden="true">
+          <div class="ruler-line"></div>
+          <div class="ruler-marker" id="ruler-marker"><span></span></div>
+        </div>
+        <p class="ruler-caption">一年级 ····· 六年级 ····· 九年级 ····· 高一 ····· 高三</p>
+      </section>
+
+      <section class="card" aria-labelledby="domain-heading">
+        <h2 id="domain-heading" class="card-title">领域表现</h2>
+        <div class="bars" id="domain-bars"></div>
+      </section>
+
+      <section class="card" aria-labelledby="kp-heading">
+        <h2 id="kp-heading" class="card-title">知识点掌握度 <small>薄弱优先</small></h2>
+        <ul class="kp-list" id="kp-list"></ul>
+      </section>
+
+      <section class="card" aria-labelledby="mis-heading">
+        <h2 id="mis-heading" class="card-title">错因诊断</h2>
+        <div id="mis-list" class="mis-list"></div>
+      </section>
+
+      <section class="card" aria-labelledby="timeline-heading">
+        <h2 id="timeline-heading" class="card-title">作答轨迹</h2>
+        <div class="timeline-wrap">
+          <svg id="timeline-chart" viewBox="0 0 640 180" role="img" aria-label="每题能力估计变化曲线"></svg>
+        </div>
+        <p class="muted small">曲线上升表示能力估计被上调；每次作答后的能力值都基于全部历史重新估计。</p>
+      </section>
+
+      <section class="card ai-card" aria-labelledby="ai-heading">
+        <div class="panel-head">
+          <h2 id="ai-heading" class="card-title">AI 学习诊断</h2>
+          <div class="ai-controls">
+            <input id="ai-focus" type="text" maxlength="60" placeholder="想让诊断聚焦什么？如：几何与函数" aria-label="诊断关注点">
+            <button class="btn btn-primary btn-sm" id="ai-btn" type="button">生成诊断</button>
+          </div>
+        </div>
+        <div id="ai-output" class="ai-output" aria-live="polite">
+          <p class="muted">点击「生成诊断」，AI 会结合你的轨迹、薄弱知识点与错因，给出针对性的学习建议。</p>
+        </div>
+      </section>
+
+      <section class="card review-card" aria-labelledby="review-heading">
+        <div class="panel-head">
+          <h2 id="review-heading" class="card-title">逐题回顾</h2>
+          <button class="btn btn-ghost btn-sm" id="review-toggle" type="button" aria-expanded="false">展开全部</button>
+        </div>
+        <ol class="review-list" id="review-list"></ol>
+      </section>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript">本测评需要启用 JavaScript 才能运行。</div>
+</noscript>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mathprobe.mapper.ItemStatMapper">
+
+    <resultMap id="statMap" type="com.mathprobe.domain.model.ItemStat">
+        <id property="itemKey" column="item_key"/>
+        <result property="exposure" column="exposure"/>
+        <result property="correctCount" column="correct_count"/>
+        <result property="totalTimeMs" column="total_time_ms"/>
+        <result property="bOffset" column="b_offset"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <select id="findAll" resultMap="statMap">
+        SELECT item_key, exposure, correct_count, total_time_ms, b_offset, updated_at FROM item_stat
+    </select>
+
+    <select id="findById" resultMap="statMap">
+        SELECT item_key, exposure, correct_count, total_time_ms, b_offset, updated_at
+        FROM item_stat WHERE item_key = #{itemKey}
+    </select>
+
+    <!-- H2 MERGE；迁移 MySQL 时替换为 INSERT ... ON DUPLICATE KEY UPDATE。 -->
+    <insert id="upsert">
+        MERGE INTO item_stat (item_key, exposure, correct_count, total_time_ms, b_offset, updated_at)
+        KEY (item_key)
+        VALUES (#{itemKey}, #{exposure}, #{correctCount}, #{totalTimeMs}, #{bOffset}, #{updatedAt})
+    </insert>
+
+</mapper>

@@ -1,0 +1,17 @@
+# Render Blueprint：把本仓库一键部署为 Web Service
+# 用法：Render 控制台 New + → Blueprint，选择本仓库即可
+services:
+  - type: web
+    name: math-probe
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/catalog
+    autoDeployTrigger: commit
+    envVars:
+      - key: MATHPROBE_DB_PATH
+        value: /app/data/mathprobe
+      - key: DEEPSEEK_API_KEY
+        sync: false

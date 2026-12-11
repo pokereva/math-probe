@@ -1,0 +1,10 @@
+target/
+data/
+node_modules/
+*.log
+*.mv.db
+*.trace.db
+.DS_Store
+.idea/
+*.iml
+.vscode/

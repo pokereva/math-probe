@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mathprobe.mapper.ItemMapper">
+
+    <resultMap id="itemMap" type="com.mathprobe.domain.model.Item">
+        <id property="itemKey" column="item_key"/>
+        <result property="grade" column="grade"/>
+        <result property="semester" column="semester"/>
+        <result property="kpCode" column="kp_code"/>
+        <result property="type" column="type"/>
+        <result property="level" column="level"/>
+        <result property="stem" column="stem"/>
+        <result property="optionsJson" column="options_json"/>
+        <result property="answer" column="answer"/>
+        <result property="answerAliasesJson" column="answer_aliases_json"/>
+        <result property="discrimination" column="a"/>
+        <result property="difficulty" column="b"/>
+        <result property="guessing" column="c"/>
+        <result property="explain" column="explain"/>
+        <result property="source" column="source"/>
+        <result property="family" column="family"/>
+    </resultMap>
+
+    <sql id="itemColumns">
+        item_key, grade, semester, kp_code, type, level, stem, options_json, answer, answer_aliases_json,
+        a, b, c, explain, source, family
+    </sql>
+
+    <!-- H2 MERGE 实现幂等写入；迁移 MySQL 时替换为 INSERT ... ON DUPLICATE KEY UPDATE。 -->
+    <insert id="upsert">
+        MERGE INTO item (
+            <include refid="itemColumns"/>
+        ) KEY (item_key) VALUES (
+            #{itemKey}, #{grade}, #{semester}, #{kpCode}, #{type}, #{level}, #{stem}, #{optionsJson},
+            #{answer}, #{answerAliasesJson}, #{discrimination}, #{difficulty}, #{guessing}, #{explain},
+            #{source}, #{family}
+        )
+    </insert>
+
+    <select id="countAll" resultType="int">
+        SELECT COUNT(1) FROM item
+    </select>
+
+    <select id="findByGrade" resultMap="itemMap">
+        SELECT
+        <include refid="itemColumns"/>
+        FROM item WHERE grade = #{grade} ORDER BY item_key
+    </select>
+
+    <select id="findAll" resultMap="itemMap">
+        SELECT
+        <include refid="itemColumns"/>
+        FROM item ORDER BY grade, item_key
+    </select>
+
+</mapper>
