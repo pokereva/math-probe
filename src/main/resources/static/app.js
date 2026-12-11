@@ -1138,7 +1138,13 @@
         if (line.indexOf('event:') === 0) {
           name = line.slice(6).trim();
         } else if (line.indexOf('data:') === 0) {
-          dataLines.push(line.slice(5).trim());
+          // 不 trim：SSE 的 data 值原样拼接，delta 可能以空格开头（例如 "##" + " " + "能力定位"），
+          // 去掉会把 Markdown 标题与英文单词之间的空格吃掉。
+          var value = line.slice(5);
+          if (value.charAt(value.length - 1) === '\r') {
+            value = value.slice(0, -1);
+          }
+          dataLines.push(value);
         }
       });
       var data = dataLines.join('\n');
